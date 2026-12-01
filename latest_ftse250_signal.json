@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-11-30T19:52:57Z",
-  "data_asof": "2026-11-30",
-  "daily_rows": 10339,
-  "quote_price": 24124.30078125,
-  "quote_timestamp": "2026-11-30",
+  "generated_at_utc": "2026-12-01T09:38:21Z",
+  "data_asof": "2026-12-01",
+  "daily_rows": 10340,
+  "quote_price": 24192.720703125,
+  "quote_timestamp": "2026-12-01",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_yahoo": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EFTMC?period1=0&period2=1796154777&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EFTMC?period1=0&period2=1796204301&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     }
@@ -25,13 +25,13 @@
   },
   "official_signal": {
     "latest": {
-      "date": "2026-11-30",
-      "close": 24124.30078125
+      "date": "2026-12-01",
+      "close": 24192.720703125
     },
-    "latestSma": 24414.37998046875,
+    "latestSma": 24390.27099609375,
     "highWater": 24938.80078125,
     "highWaterDate": "2026-08-28",
-    "latestDd": -0.03265995053829429,
+    "latestDd": -0.029916437629428194,
     "regime": "tier2",
     "entryClose": 20492.0,
     "entryDate": "2024-05-08",
@@ -47,33 +47,32 @@
   },
   "provisional_signal": {
     "latest": {
-      "date": "2026-11-30",
-      "close": 24124.30078125
+      "date": "2026-12-01",
+      "close": 24192.720703125
     },
-    "latestSma": 24386.85,
+    "latestSma": 24354.1220703125,
     "highWater": 24938.80078125,
     "highWaterDate": "2026-08-28",
-    "latestDd": -0.03265995053829429,
+    "latestDd": -0.029916437629428194,
     "regime": "tier2",
     "entryClose": 20492.0,
     "entryDate": "2024-05-08",
     "recoveryTarget": 28688.8,
     "aboveSma": false,
-    "recoveryOk": false,
-    "targetLeverage": 0,
-    "activeEntryClose": null,
-    "activeEntryDate": null,
-    "activeEntryLeverage": null,
-    "activeEntryPnl": null,
-    "explanation": "2x tier is armed, but lead guard failed; using base cash/1x rule."
+    "recoveryOk": true,
+    "targetLeverage": 1,
+    "activeEntryClose": 24192.720703125,
+    "activeEntryDate": "2026-12-01",
+    "activeEntryLeverage": 1,
+    "activeEntryPnl": 0.0,
+    "explanation": "Recovery tier2 armed at 1x max (lead guard passed)."
   },
   "trade_alert_state": {
-    "last_observed_asof": "2026-11-30",
+    "last_observed_asof": "2026-12-01",
     "last_observed_target_leverage": 0,
     "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-11-30T19:52:57Z",
+    "last_checked_at_utc": "2026-12-01T09:38:21Z",
     "last_email_sent_on": "2026-11-30",
-    "last_email_sent_timezone": "Europe/London",
     "last_transition": {
       "id": "2026-11-27:1->2026-11-30:0",
       "detected_at_utc": "2026-11-30T19:52:57Z",

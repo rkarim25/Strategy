@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-11-30T19:52:55Z",
+  "generated_at_utc": "2026-12-01T09:38:20Z",
   "data_asof": "2026-11-30",
   "daily_rows": 7546,
-  "quote_price": 27090.806640625,
+  "quote_price": 27065.431640625,
   "quote_timestamp": "2026-11-30",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
@@ -30,12 +30,12 @@
   "official_signal": {
     "latest": {
       "date": "2026-11-30",
-      "close": 27087.919921875
+      "close": 27065.4296875
     },
-    "latestSma": 27208.267578125,
+    "latestSma": 27207.14306640625,
     "highWater": 31224.470703125,
     "highWaterDate": "2026-10-06",
-    "latestDd": -0.13247785112450305,
+    "latestDd": -0.13319812704491274,
     "regime": "tier2",
     "entryClose": 28776.80078125,
     "entryDate": "2026-08-03",
@@ -46,18 +46,18 @@
     "activeEntryClose": 28776.80078125,
     "activeEntryDate": "2026-08-03",
     "activeEntryLeverage": 2,
-    "activeEntryPnl": -0.05868897214159463,
+    "activeEntryPnl": -0.059470512610459214,
     "explanation": "2x recovery tier is active and price is inside the 0.75% SMA20 lead guard."
   },
   "provisional_signal": {
     "latest": {
       "date": "2026-11-30",
-      "close": 27090.806640625
+      "close": 27065.431640625
     },
-    "latestSma": 27163.31689453125,
+    "latestSma": 27160.9236328125,
     "highWater": 31224.470703125,
     "highWaterDate": "2026-10-06",
-    "latestDd": -0.13238540059820114,
+    "latestDd": -0.13319806449381244,
     "regime": "tier2",
     "entryClose": 28776.80078125,
     "entryDate": "2026-08-03",
@@ -68,16 +68,15 @@
     "activeEntryClose": 28776.80078125,
     "activeEntryDate": "2026-08-03",
     "activeEntryLeverage": 2,
-    "activeEntryPnl": -0.05858865804580815,
+    "activeEntryPnl": -0.05947044473894647,
     "explanation": "2x recovery tier is active and price is inside the 0.75% SMA20 lead guard."
   },
   "trade_alert_state": {
     "last_observed_asof": "2026-11-30",
     "last_observed_target_leverage": 2,
     "last_observed_target_label": "2x",
-    "last_checked_at_utc": "2026-11-30T19:52:55Z",
+    "last_checked_at_utc": "2026-12-01T09:38:20Z",
     "last_email_sent_on": "2026-11-30",
-    "last_email_sent_timezone": "Europe/London",
     "last_transition": {
       "id": "2026-11-27:0->2026-11-30:2",
       "detected_at_utc": "2026-11-30T19:52:55Z",
