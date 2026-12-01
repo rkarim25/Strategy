@@ -1,30 +1,16 @@
 {
-  "generated_at_utc": "2026-12-01T09:38:24Z",
+  "generated_at_utc": "2026-12-01T10:22:18Z",
   "window_days": 7,
   "score": 9,
   "label": "Bullish",
-  "explanation": "9/10 is bullish from a 7-day headline keyword scan. Bullish drivers: US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com; Stock Market Today: Nasdaq, S&P 500 Surge as Market Extends AI Rally; Anthropic Shares Jump More Than 10% - Yahoo Finance.",
+  "explanation": "9/10 is bullish from a 7-day headline keyword scan. Bullish drivers: Asian Stocks Poised to Gain as Tech Rally Builds: Markets Wrap - Bloomberg.com; Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag. Bearish offsets: Euro zone inflation eases from three-year high \u2014 but rate hike still looms; Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties.",
   "articles": [
     {
-      "title": "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2ZFa0FGcTRjb19HbGxhWGxZc05LTXQ2WUJDTTQzc2hYNGVrbE5GQWtlcERpWGdVZmptNEFUM0ltY0ZobVhoaVo1Qzl4ZTFuNlBDSXFNaG9ETXFDOGdYSGppVVh1cW10TFJ5RG9sVVNYZmUzMHk2VlROMG9yVDM3UzRtM1VSbXlaYWlSN01McUlncVljREZvOGY5UzZaSjc3R3MzdWJUOF9oS3ZLU2c3bmV0MA?oc=5",
-      "published": "2026-11-27T21:01:23Z",
-      "tone": "bullish"
-    },
-    {
-      "title": "Stock Market Today: Nasdaq, S&P 500 Surge as Market Extends AI Rally; Anthropic Shares Jump More Than 10% - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUVF5dllXVWVmZmtyUHRFeUl1YW9BYU0wYU5DUHVnWWFZZ2xXQWdHd3BFUWFDNzNfYlh3YmJUNW1hbEFyTTFEeWZucmJtZEFvQ3J2QjhVNE1Gb3pJdlFtX1lRUFoxVHl1ZTVtV2o3Ui1hOXV2YzMycFd0OTVXb3kwVE0xcGt3Y3VaOHNZektja2lXQ0E?oc=5",
-      "published": "2026-11-30T13:11:05Z",
-      "tone": "bullish"
-    },
-    {
-      "title": "Wall Street ends higher as AI stocks rebound, Nasdaq leads gains - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUURBSXZfX25LbG5zUFY3TnE4ai11SlV5eVNNcEpMVGZFTkVwQ3E3d2luM2FQUER4VDFOb3BlSnY4eVBSbW1jdVM4c3pLY21TZnZ5cHZJZklDQTQxYWF1THlVRl90Q1hCTEVRSVBqYmliN05kV1FUclFrQkdCNDNJSEoweUtDaW9FcWY4WG1fQzdpb2UzNkdyNg?oc=5",
-      "published": "2026-11-27T00:31:00Z",
-      "tone": "bullish"
+      "title": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+      "published": "2026-12-01T10:21:12Z",
+      "tone": "bearish"
     },
     {
       "title": "Asian Stocks Poised to Gain as Tech Rally Builds: Markets Wrap - Bloomberg.com",
@@ -39,6 +25,20 @@
       "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-chip-demand-035044793.html?.tsrc=rss",
       "published": "2026-12-01T03:50:44Z",
       "tone": "bullish"
+    },
+    {
+      "title": "U.S. Stocks Rise as AI Rebound Continues - WSJ",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMkhCVzE1TWtjbjJoR0VKYTlneTRreXNJcHhDVVpIZXFrRWhJRDNrdzlHUlBIZXNvZmVQUE9INENncEd4TWxjYlFwVlhmTDB0SUN5cVRDLUtpQ0pReHdaQTFTbURlMFZ0eEFhemFrVldxUnBRbmtFaEZPZG1sZ1MzWE5rTzV0UXJFLW9V?oc=5",
+      "published": "2026-11-30T21:53:00Z",
+      "tone": "bullish"
+    },
+    {
+      "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+      "published": "2026-11-30T22:00:35Z",
+      "tone": "bearish"
     }
   ],
   "data_source": {
@@ -69,10 +69,10 @@
         "ok": true,
         "status": 200,
         "name": "Google News market query",
-        "articles": 84
+        "articles": 60
       }
     ],
-    "headline_count": 133,
+    "headline_count": 109,
     "method": "RSS headlines from the last 7 days scored with weighted bullish/bearish keyword lists."
   },
   "limitations": [

@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-01T09:38:23Z",
+  "generated_at_utc": "2026-12-01T10:22:17Z",
   "data_asof": "2026-12-01",
-  "daily_rows": 3507,
-  "quote_price": 22599.0,
+  "daily_rows": 3508,
+  "quote_price": 22771.0,
   "quote_timestamp": "2026-12-01",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_yahoo": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/LQQ3.L?period1=0&period2=1796204302&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/LQQ3.L?period1=0&period2=1796206937&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     }
@@ -26,12 +26,12 @@
   "official_signal": {
     "latest": {
       "date": "2026-12-01",
-      "close": 22599.0
+      "close": 22771.0
     },
-    "latestSma": 23182.25,
+    "latestSma": 22988.85,
     "highWater": 37632.0,
     "highWaterDate": "2026-06-02",
-    "latestDd": -0.3994738520408163,
+    "latestDd": -0.39490327380952384,
     "regime": "tier2",
     "entryClose": 31980.5,
     "entryDate": "2026-05-18",
@@ -48,30 +48,30 @@
   "provisional_signal": {
     "latest": {
       "date": "2026-12-01",
-      "close": 22599.0
+      "close": 22771.0
     },
-    "latestSma": 22994.5,
+    "latestSma": 22780.9,
     "highWater": 37632.0,
     "highWaterDate": "2026-06-02",
-    "latestDd": -0.3994738520408163,
-    "regime": "tier2",
-    "entryClose": 31980.5,
-    "entryDate": "2026-05-18",
-    "recoveryTarget": 44772.7,
+    "latestDd": -0.39490327380952384,
+    "regime": "tier3",
+    "entryClose": 22771.0,
+    "entryDate": "2026-12-01",
+    "recoveryTarget": 26186.649999999998,
     "aboveSma": false,
-    "recoveryOk": false,
-    "targetLeverage": 0,
-    "activeEntryClose": null,
-    "activeEntryDate": null,
-    "activeEntryLeverage": null,
-    "activeEntryPnl": null,
-    "explanation": "2x tier is armed, but lead guard failed; using base cash/1x rule."
+    "recoveryOk": true,
+    "targetLeverage": 1,
+    "activeEntryClose": 22771.0,
+    "activeEntryDate": "2026-12-01",
+    "activeEntryLeverage": 1,
+    "activeEntryPnl": 0.0,
+    "explanation": "Drawdown hit B=-25%; tier3 armed at 1x max."
   },
   "trade_alert_state": {
     "last_observed_asof": "2026-12-01",
     "last_observed_target_leverage": 0,
     "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-01T09:38:23Z",
+    "last_checked_at_utc": "2026-12-01T10:22:17Z",
     "last_email_sent_on": "2026-10-15",
     "last_transition": {
       "id": "2026-10-13:1->2026-10-15:0",
