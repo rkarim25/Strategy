@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-02T03:51:59Z",
+  "generated_at_utc": "2026-12-02T16:30:15Z",
   "data_asof": "2026-12-02",
   "daily_rows": 6590,
-  "quote_price": 3603.60009765625,
+  "quote_price": 3672.300048828125,
   "quote_timestamp": "2026-12-02",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_yahoo_gold": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=0&period2=1796269919&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=0&period2=1796315414&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     },
@@ -31,12 +31,12 @@
   "official_signal": {
     "latest": {
       "date": "2026-12-02",
-      "close": 3603.60009765625
+      "close": 3672.300048828125
     },
-    "latestSma": 3806.199987792969,
+    "latestSma": 3809.6349853515626,
     "highWater": 5318.39990234375,
     "highWaterDate": "2026-01-29",
-    "latestDd": -0.3224277670304202,
+    "latestDd": -0.3095103572016482,
     "regime": "tier2",
     "entryClose": 4109.10009765625,
     "entryDate": "2025-10-21",
@@ -53,12 +53,12 @@
   "provisional_signal": {
     "latest": {
       "date": "2026-12-02",
-      "close": 3603.60009765625
+      "close": 3672.300048828125
     },
-    "latestSma": 3782.7299926757814,
+    "latestSma": 3789.599987792969,
     "highWater": 5318.39990234375,
     "highWaterDate": "2026-01-29",
-    "latestDd": -0.3224277670304202,
+    "latestDd": -0.3095103572016482,
     "regime": "tier2",
     "entryClose": 4109.10009765625,
     "entryDate": "2025-10-21",
@@ -76,7 +76,7 @@
     "last_observed_asof": "2026-12-02",
     "last_observed_target_leverage": 0,
     "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-02T03:51:59Z",
+    "last_checked_at_utc": "2026-12-02T16:30:15Z",
     "last_email_sent_on": "2026-11-11",
     "last_transition": {
       "id": "2026-11-11:1->2026-11-11:0",

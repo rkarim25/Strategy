@@ -1,36 +1,36 @@
 {
-  "generated_at_utc": "2026-12-02T03:52:02Z",
+  "generated_at_utc": "2026-12-02T16:30:23Z",
   "window_days": 7,
-  "score": 9,
+  "score": 8,
   "label": "Bullish",
-  "explanation": "9/10 is bullish from a 7-day headline keyword scan. Bullish drivers: US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com; U.S. Stocks Rise as AI Rebound Continues - WSJ.",
+  "explanation": "8/10 is bullish from a 7-day headline keyword scan. Bullish drivers: US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com; Stock Market Today: S&P 500, Nasdaq Jump as AI Rally Picks Up Steam; Nvidia, Anthropic Pace Tech Gains - Yahoo Finance. Bearish offsets: Warren Buffett Said Games Are Won on the Playing Field, Not the Scoreboard. The S&P 500 Came Back From All 28 of Its Earlier 10% Drops Since 1974..",
   "articles": [
     {
       "title": "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2ZFa0FGcTRjb19HbGxhWGxZc05LTXQ2WUJDTTQzc2hYNGVrbE5GQWtlcERpWGdVZmptNEFUM0ltY0ZobVhoaVo1Qzl4ZTFuNlBDSXFNaG9ETXFDOGdYSGppVVh1cW10TFJ5RG9sVVNYZmUzMHk2VlROMG9yVDM3UzRtM1VSbXlaYWlSN01McUlncVljREZvOGY5UzZaSjc3R3MzdWJUOF9oS3ZLU2c3bmV0MA?oc=5",
-      "published": "2026-11-27T21:01:23Z",
+      "published": "2026-11-26T21:59:57Z",
       "tone": "bullish"
+    },
+    {
+      "title": "Stock Market Today: S&P 500, Nasdaq Jump as AI Rally Picks Up Steam; Nvidia, Anthropic Pace Tech Gains - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaS12NDM3N1NFT2xJQU9zUmMweXVyU2R0UVVpM1VxZGZCd3N3MTJodjRQMDQ1R21yMnJHS1dKTzRmTlBOV2szNkVqaDBILVNQajRNbEdadjNDV2dybkVrZXg0Vjd1UGFzT3NNSmY1dTdfYTdvY0NmN0tGWEloZjVVeGM1UEFZNUVYRmp4eTZYbHlkZW8?oc=5",
+      "published": "2026-12-01T13:28:29Z",
+      "tone": "bullish"
+    },
+    {
+      "title": "Warren Buffett Said Games Are Won on the Playing Field, Not the Scoreboard. The S&P 500 Came Back From All 28 of Its Earlier 10% Drops Since 1974.",
+      "source": "Yahoo Finance S&P 500",
+      "url": "https://www.fool.com/investing/2026/12/02/warren-buffett-said-games-are-won-on-the-playing-field-not-the-scoreboard-the-s-and-p-500-came-back-from-all-28-of-its-earlier-10-drops-since-1974/?.tsrc=rss",
+      "published": "2026-12-02T16:00:01Z",
+      "tone": "bearish"
     },
     {
       "title": "U.S. Stocks Rise as AI Rebound Continues - WSJ",
       "source": "WSJ",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMkhCVzE1TWtjbjJoR0VKYTlneTRreXNJcHhDVVpIZXFrRWhJRDNrdzlHUlBIZXNvZmVQUE9INENncEd4TWxjYlFwVlhmTDB0SUN5cVRDLUtpQ0pReHdaQTFTbURlMFZ0eEFhemFrVldxUnBRbmtFaEZPZG1sZ1MzWE5rTzV0UXJFLW9V?oc=5",
       "published": "2026-11-30T21:53:00Z",
-      "tone": "bullish"
-    },
-    {
-      "title": "Stock Market Today, Dec. 1: IREN Rallies as Investors Return to AI Infrastructure Names",
-      "source": "Yahoo Finance S&P 500",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-iren-rallies-as-investors-return-to-ai-infrastructure-names/?.tsrc=rss",
-      "published": "2026-12-01T23:27:15Z",
-      "tone": "bullish"
-    },
-    {
-      "title": "U.S. Stocks Jump as Huang Return Triggers AI Rally - WSJ",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQajZxMGxpSnJMTmhqWXc3Qk5kcWpab1VMbThnTXRmMHdOLWE1S2YtbUxKdUFQbkpxSElxRWZPRzJHa0NxcUJXbzhVQWZKX1NiVHpFYnBSRHQ4MzFLNTJnZWVjVEw4QzdxbWZtRFlhZnQzM0R1WU5DSGtJVVpZdU5XZFphQl9vUG9MTUI1VXpCS3JITVFQNjR5cA?oc=5",
-      "published": "2026-12-01T10:22:57Z",
       "tone": "bullish"
     },
     {
@@ -69,10 +69,10 @@
         "ok": true,
         "status": 200,
         "name": "Google News market query",
-        "articles": 86
+        "articles": 89
       }
     ],
-    "headline_count": 135,
+    "headline_count": 138,
     "method": "RSS headlines from the last 7 days scored with weighted bullish/bearish keyword lists."
   },
   "limitations": [
