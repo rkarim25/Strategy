@@ -1,29 +1,15 @@
 {
-  "generated_at_utc": "2026-12-01T10:22:18Z",
+  "generated_at_utc": "2026-12-02T03:52:02Z",
   "window_days": 7,
   "score": 9,
   "label": "Bullish",
-  "explanation": "9/10 is bullish from a 7-day headline keyword scan. Bullish drivers: Asian Stocks Poised to Gain as Tech Rally Builds: Markets Wrap - Bloomberg.com; Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag. Bearish offsets: Euro zone inflation eases from three-year high \u2014 but rate hike still looms; Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties.",
+  "explanation": "9/10 is bullish from a 7-day headline keyword scan. Bullish drivers: US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com; U.S. Stocks Rise as AI Rebound Continues - WSJ.",
   "articles": [
     {
-      "title": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-      "published": "2026-12-01T10:21:12Z",
-      "tone": "bearish"
-    },
-    {
-      "title": "Asian Stocks Poised to Gain as Tech Rally Builds: Markets Wrap - Bloomberg.com",
+      "title": "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
       "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNclNneTJUR195RHB5VlFsWE5VSklHR0p0RU5CWS1OQU8xTTRuNi11Q2RKbW1EZkJpUDJ2QVlxODdQZWJVRHcxVEVPQmRGTTZEV3VPM3RaajNmNEpOS1FiZF9tVW9qTTA3SkZlZFVPT2JrQ3A1RXQzd3Axc0hsUTM3VXcwOEFIeXlmQU5yZHlqbGRtckFz?oc=5",
-      "published": "2026-12-01T08:36:31Z",
-      "tone": "bullish"
-    },
-    {
-      "title": "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag",
-      "source": "Yahoo Finance S&P 500",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-chip-demand-035044793.html?.tsrc=rss",
-      "published": "2026-12-01T03:50:44Z",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2ZFa0FGcTRjb19HbGxhWGxZc05LTXQ2WUJDTTQzc2hYNGVrbE5GQWtlcERpWGdVZmptNEFUM0ltY0ZobVhoaVo1Qzl4ZTFuNlBDSXFNaG9ETXFDOGdYSGppVVh1cW10TFJ5RG9sVVNYZmUzMHk2VlROMG9yVDM3UzRtM1VSbXlaYWlSN01McUlncVljREZvOGY5UzZaSjc3R3MzdWJUOF9oS3ZLU2c3bmV0MA?oc=5",
+      "published": "2026-11-27T21:01:23Z",
       "tone": "bullish"
     },
     {
@@ -34,11 +20,25 @@
       "tone": "bullish"
     },
     {
-      "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
-      "published": "2026-11-30T22:00:35Z",
-      "tone": "bearish"
+      "title": "Stock Market Today, Dec. 1: IREN Rallies as Investors Return to AI Infrastructure Names",
+      "source": "Yahoo Finance S&P 500",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-iren-rallies-as-investors-return-to-ai-infrastructure-names/?.tsrc=rss",
+      "published": "2026-12-01T23:27:15Z",
+      "tone": "bullish"
+    },
+    {
+      "title": "U.S. Stocks Jump as Huang Return Triggers AI Rally - WSJ",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQajZxMGxpSnJMTmhqWXc3Qk5kcWpab1VMbThnTXRmMHdOLWE1S2YtbUxKdUFQbkpxSElxRWZPRzJHa0NxcUJXbzhVQWZKX1NiVHpFYnBSRHQ4MzFLNTJnZWVjVEw4QzdxbWZtRFlhZnQzM0R1WU5DSGtJVVpZdU5XZFphQl9vUG9MTUI1VXpCS3JITVFQNjR5cA?oc=5",
+      "published": "2026-12-01T10:22:57Z",
+      "tone": "bullish"
+    },
+    {
+      "title": "Wall Street ends higher as battered AI stocks gain in volatile week - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGx5dUNYcGtCM2ZGUXB0RDNfNzF5TkNJNEctdjFiak5JRHExWWZVODg2c3hDcDZCUjdpWGpVYUg2bFE4UE5NQVJZUk52UzZGS082TTJiRWN4MTVxQlNXSTlmWnkzXzlyUzJONjlGSkNzVFNFSUlvRTRXQWxpbC1mQ2llcXRWWEIwZlpnVjBDZy1LcXU0MGc?oc=5",
+      "published": "2026-11-27T22:10:11Z",
+      "tone": "bullish"
     }
   ],
   "data_source": {
@@ -69,10 +69,10 @@
         "ok": true,
         "status": 200,
         "name": "Google News market query",
-        "articles": 60
+        "articles": 86
       }
     ],
-    "headline_count": 109,
+    "headline_count": 135,
     "method": "RSS headlines from the last 7 days scored with weighted bullish/bearish keyword lists."
   },
   "limitations": [
