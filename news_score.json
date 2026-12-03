@@ -1,15 +1,29 @@
 {
-  "generated_at_utc": "2026-12-03T08:34:32Z",
+  "generated_at_utc": "2026-12-03T20:47:13Z",
   "window_days": 7,
-  "score": 8,
+  "score": 7,
   "label": "Bullish",
-  "explanation": "8/10 is bullish from a 7-day headline keyword scan. Bullish drivers: AI stocks extend rebound as Wall Street notches a third straight gain - CommBank; Wall Street Is Missing the Bigger Picture on Marvell Technology's AI Surge - The Motley Fool.",
+  "explanation": "7/10 is bullish from a 7-day headline keyword scan. Bullish drivers: AI shopping agents surge in popularity, but Black Friday sales were largely a dud; Stock Market Today, Dec. 3: Wall Street's AI Trade Takes a Turn as Cybersecurity Stocks Surge and Nvidia CEO Faces Congress - Nasdaq. Bearish offsets: Stock Market Today: Dow Falls 275 Points, S&P 500 and Nasdaq Slip as Nvidia and Crypto Selloff Weigh - Around Prague; Stock Market Sell-Off: 1 Unstoppable S&P 500 Stock Down 60% to Buy Before the End of 2026.",
   "articles": [
     {
-      "title": "AI stocks extend rebound as Wall Street notches a third straight gain - CommBank",
-      "source": "CommBank",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSGRiOF9zMXFnM2lKMWFDNUF2ZmZKaUZkMmQ4VFFIcmxaYzFzZ2U2M2ZlQkU4SGxIZjRSOTdTYzlnVjVmbUF2ckRORHdOVW1QanBZckxGT1hjWGVhQXVkblpDV0I5UkxyenhlUEFWNUdxQzhPcWYxOXJVd3ZWcGhvM0h0SEliS09HaDBPVFE2aWIwdVJGUjdpREE4Q3Q4R1JHMDNsZG1RT3YxV1EtLWdWQ3AwOVRfQQ?oc=5",
-      "published": "2026-12-01T22:53:12Z",
+      "title": "Stock Market Today: Dow Falls 275 Points, S&P 500 and Nasdaq Slip as Nvidia and Crypto Selloff Weigh - Around Prague",
+      "source": "Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSzFpZEZSRHBZUnRVUGNyQXMyNWQ5NFUtNFFQdmEzNnVoa0hadDhhMFlyajZwSDhhUHIzcGFQczBELVliNS1NSXVMUmVDY0Y3VzlnRXB5TDNGRnF2ZDJpbmlXY28wX294Z1IxMXgwSlFNZ0NTcDZpMmFwRFhjUVh2ZHloWG5QbVVPVlJ0QmY4RjNnUUxST2cwVFVSbmp6Qi14MndEcVlUV0RheVRhLS1sQ3hn?oc=5",
+      "published": "2026-12-03T15:13:37Z",
+      "tone": "bearish"
+    },
+    {
+      "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
+      "published": "2026-12-03T20:11:59Z",
+      "tone": "bullish"
+    },
+    {
+      "title": "Stock Market Today, Dec. 3: Wall Street's AI Trade Takes a Turn as Cybersecurity Stocks Surge and Nvidia CEO Faces Congress - Nasdaq",
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMDJJdlh5V21najRTOFRySVRrVFZsa25aMkhyWExPSDRCNi1aRjJpb0xMU0hVZDhsV2JKYXhNWGlkRWZKYk1pQmswTmUyMGlsQzY3am9FMlNHYmJKd2N0emJxS1A3S2dXNk5oTDJVNGtCenhEcGpEM0NpZVVjbWcwMllKQVdXcXZqcm9iem5UM1dOUFBLdGQxS05GSUV1akVrVWhodUJwNVZqOFdwb3Vydnd1U0tqbWpjWG9Zbw?oc=5",
+      "published": "2026-12-03T17:42:00Z",
       "tone": "bullish"
     },
     {
@@ -20,25 +34,11 @@
       "tone": "bullish"
     },
     {
-      "title": "Healthcare Shines, Helping Dow Notch a 7-Day Gain",
+      "title": "Stock Market Sell-Off: 1 Unstoppable S&P 500 Stock Down 60% to Buy Before the End of 2026",
       "source": "Yahoo Finance S&P 500",
-      "url": "https://finance.yahoo.com/m/16465145-3d13-3608-b76d-183b0aad1d8e/healthcare-shines%2C-helping.html?.tsrc=rss",
-      "published": "2026-12-02T22:54:41Z",
-      "tone": "bullish"
-    },
-    {
-      "title": "Stock Market Today, Dec. 2: Marvell Rises on Record Revenue and Raised Outlook",
-      "source": "Yahoo Finance S&P 500",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-marvell-rises-on-record-revenue-and-raised-outlook/?.tsrc=rss",
-      "published": "2026-12-02T22:30:04Z",
-      "tone": "bullish"
-    },
-    {
-      "title": "Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November. Is Wall Street Setting Up for a December Rally? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc2FxbVJlQ012LURMem4xSTQxMmtoSHRFUlFrUlRLQ2lIclZmbDBGVjF1R1JsLUZRcGJiTHZ0anNUcnhYQmhnSVM1TU5UbnNEaGpUQkMwRlJnZElBcDM4V2s5RklFZ3ZrYUFnWFRUWTE4dEl5c0owRWtxNlBUbWQ1RXNhTGlNYjJtbEJtTjhGTEJWZHM?oc=5",
-      "published": "2026-12-01T22:01:02Z",
-      "tone": "bullish"
+      "url": "https://www.fool.com/investing/2026/12/03/stock-market-sell-off-1-unstoppable-s-and-p-500-stock-down-60-to-buy-before-the-end-of-2026/?.tsrc=rss",
+      "published": "2026-12-03T20:15:20Z",
+      "tone": "bearish"
     }
   ],
   "data_source": {
@@ -48,7 +48,7 @@
         "ok": true,
         "status": 200,
         "name": "Yahoo Finance S&P 500",
-        "articles": 18
+        "articles": 19
       },
       {
         "url": "https://feeds.content.dowjones.io/public/rss/mw_marketpulse",
@@ -69,10 +69,10 @@
         "ok": true,
         "status": 200,
         "name": "Google News market query",
-        "articles": 84
+        "articles": 61
       }
     ],
-    "headline_count": 132,
+    "headline_count": 110,
     "method": "RSS headlines from the last 7 days scored with weighted bullish/bearish keyword lists."
   },
   "limitations": [
