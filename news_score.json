@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-03T20:47:13Z",
+  "generated_at_utc": "2026-12-03T21:18:49Z",
   "window_days": 7,
   "score": 7,
   "label": "Bullish",
-  "explanation": "7/10 is bullish from a 7-day headline keyword scan. Bullish drivers: AI shopping agents surge in popularity, but Black Friday sales were largely a dud; Stock Market Today, Dec. 3: Wall Street's AI Trade Takes a Turn as Cybersecurity Stocks Surge and Nvidia CEO Faces Congress - Nasdaq. Bearish offsets: Stock Market Today: Dow Falls 275 Points, S&P 500 and Nasdaq Slip as Nvidia and Crypto Selloff Weigh - Around Prague; Stock Market Sell-Off: 1 Unstoppable S&P 500 Stock Down 60% to Buy Before the End of 2026.",
+  "explanation": "7/10 is bullish from a 7-day headline keyword scan. Bullish drivers: Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares; AI shopping agents surge in popularity, but Black Friday sales were largely a dud. Bearish offsets: Stock Market Today: Dow Falls 275 Points, S&P 500 and Nasdaq Slip as Nvidia and Crypto Selloff Weigh - Around Prague.",
   "articles": [
     {
       "title": "Stock Market Today: Dow Falls 275 Points, S&P 500 and Nasdaq Slip as Nvidia and Crypto Selloff Weigh - Around Prague",
@@ -11,6 +11,13 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSzFpZEZSRHBZUnRVUGNyQXMyNWQ5NFUtNFFQdmEzNnVoa0hadDhhMFlyajZwSDhhUHIzcGFQczBELVliNS1NSXVMUmVDY0Y3VzlnRXB5TDNGRnF2ZDJpbmlXY28wX294Z1IxMXgwSlFNZ0NTcDZpMmFwRFhjUVh2ZHloWG5QbVVPVlJ0QmY4RjNnUUxST2cwVFVSbmp6Qi14MndEcVlUV0RheVRhLS1sQ3hn?oc=5",
       "published": "2026-12-03T15:13:37Z",
       "tone": "bearish"
+    },
+    {
+      "title": "Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+      "published": "2026-12-03T21:14:58Z",
+      "tone": "bullish"
     },
     {
       "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
@@ -32,13 +39,6 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQnpjTllCV0NWRExlWEQzTFFIaWFkNi1qS3Z6WW5ES1VNcUQ1TkI2eHhQLTRVRmRCRlFZQzhCZWNiY0E5VmZIcUFXSThnRkQ1X090eE05ckFyT3Q1V0dkaVNsQk9HdW1IWHMzbmxocFNpaTdjQXRkLWRVZzd2SUpIbi1qSUE2Y3pxcVVHdWFBX2RPcXI3MWN4TU5FaktULVpXN3lzRFVpMW5zR01GOTVPX1Q5cmxKZGs?oc=5",
       "published": "2026-12-02T19:19:02Z",
       "tone": "bullish"
-    },
-    {
-      "title": "Stock Market Sell-Off: 1 Unstoppable S&P 500 Stock Down 60% to Buy Before the End of 2026",
-      "source": "Yahoo Finance S&P 500",
-      "url": "https://www.fool.com/investing/2026/12/03/stock-market-sell-off-1-unstoppable-s-and-p-500-stock-down-60-to-buy-before-the-end-of-2026/?.tsrc=rss",
-      "published": "2026-12-03T20:15:20Z",
-      "tone": "bearish"
     }
   ],
   "data_source": {
@@ -69,10 +69,10 @@
         "ok": true,
         "status": 200,
         "name": "Google News market query",
-        "articles": 61
+        "articles": 63
       }
     ],
-    "headline_count": 110,
+    "headline_count": 112,
     "method": "RSS headlines from the last 7 days scored with weighted bullish/bearish keyword lists."
   },
   "limitations": [
