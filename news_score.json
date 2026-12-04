@@ -1,22 +1,22 @@
 {
-  "generated_at_utc": "2026-12-04T15:38:41Z",
+  "generated_at_utc": "2026-12-04T22:56:50Z",
   "window_days": 7,
-  "score": 4,
+  "score": 5,
   "label": "Neutral",
-  "explanation": "4/10 is neutral from a 7-day headline keyword scan. Bearish offsets: Bitcoin sell-off tests Trump Media\u2019s new $200 million loan; World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth.",
+  "explanation": "5/10 is neutral from a 7-day headline keyword scan. Bullish drivers: Stock Market Today: Nasdaq, S&P 500 Surge as Market Extends AI Rally; Anthropic Shares Jump More Than 10% - Yahoo Finance; U.S. Stocks Rise as AI Rebound Continues - WSJ. Bearish offsets: Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off; US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance.",
   "articles": [
     {
-      "title": "Bitcoin sell-off tests Trump Media\u2019s new $200 million loan",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
-      "published": "2026-12-04T15:02:30Z",
-      "tone": "bearish"
+      "title": "Stock Market Today: Nasdaq, S&P 500 Surge as Market Extends AI Rally; Anthropic Shares Jump More Than 10% - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUVF5dllXVWVmZmtyUHRFeUl1YW9BYU0wYU5DUHVnWWFZZ2xXQWdHd3BFUWFDNzNfYlh3YmJUNW1hbEFyTTFEeWZucmJtZEFvQ3J2QjhVNE1Gb3pJdlFtX1lRUFoxVHl1ZTVtV2o3Ui1hOXV2YzMycFd0OTVXb3kwVE0xcGt3Y3VaOHNZektja2lXQ0E?oc=5",
+      "published": "2026-11-30T13:11:05Z",
+      "tone": "bullish"
     },
     {
-      "title": "World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
+      "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
       "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-      "published": "2026-12-04T13:57:27Z",
+      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "published": "2026-12-04T21:25:21Z",
       "tone": "bearish"
     },
     {
@@ -34,11 +34,11 @@
       "tone": "bearish"
     },
     {
-      "title": "Stock Market Today: S&P 500, Nasdaq Fall as Nvidia, AMD & Oracle Lead AI Selloff - Coinpaper",
-      "source": "Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVUZpOEVLSXBTcENQaU41NWh0Q3FDVHNPNllNSlJYcTd0cWFtdTRQRE9LS25IMVN2aVExTlZoOVlOWjFsQXhtQTBpNUdZVlB5dFZmVW8yWTdYR2ZvVEdxdFR3X081UjM0NVNOaFJHMGNIVHhYd0dZODRPM3FpNXRNTHQwWXhiNWpTZVVRU1dUQzJveHVqYjN1SDY2dFZxZ2VqZWNkYnNNZlYyWDdYLUNicQ?oc=5",
-      "published": "2026-12-04T15:30:18Z",
-      "tone": "bearish"
+      "title": "U.S. Stocks Rise as AI Rebound Continues - WSJ",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMkhCVzE1TWtjbjJoR0VKYTlneTRreXNJcHhDVVpIZXFrRWhJRDNrdzlHUlBIZXNvZmVQUE9INENncEd4TWxjYlFwVlhmTDB0SUN5cVRDLUtpQ0pReHdaQTFTbURlMFZ0eEFhemFrVldxUnBRbmtFaEZPZG1sZ1MzWE5rTzV0UXJFLW9V?oc=5",
+      "published": "2026-11-30T21:53:00Z",
+      "tone": "bullish"
     }
   ],
   "data_source": {
@@ -69,10 +69,10 @@
         "ok": true,
         "status": 200,
         "name": "Google News market query",
-        "articles": 60
+        "articles": 88
       }
     ],
-    "headline_count": 109,
+    "headline_count": 137,
     "method": "RSS headlines from the last 7 days scored with weighted bullish/bearish keyword lists."
   },
   "limitations": [

@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-04T15:38:37Z",
+  "generated_at_utc": "2026-12-04T22:56:45Z",
   "data_asof": "2026-12-04",
   "daily_rows": 6592,
-  "quote_price": 3740.10009765625,
+  "quote_price": 3820.10009765625,
   "quote_timestamp": "2026-12-04",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_yahoo_gold": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=0&period2=1796485117&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=0&period2=1796511405&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     },
@@ -31,65 +31,66 @@
   "official_signal": {
     "latest": {
       "date": "2026-12-04",
-      "close": 3740.39990234375
+      "close": 3820.10009765625
     },
-    "latestSma": 3776.234973144531,
+    "latestSma": 3780.2199829101564,
     "highWater": 5318.39990234375,
     "highWaterDate": "2026-01-29",
-    "latestDd": -0.29670578162138495,
+    "latestDd": -0.28172003463433026,
     "regime": "tier3",
     "entryClose": 3770.89990234375,
     "entryDate": "2026-12-03",
     "recoveryTarget": 4336.534887695312,
-    "aboveSma": false,
-    "recoveryOk": false,
-    "targetLeverage": 0,
-    "activeEntryClose": null,
-    "activeEntryDate": null,
-    "activeEntryLeverage": null,
-    "activeEntryPnl": null,
-    "explanation": "3x tier is armed, but lead guard failed; using base cash/1x rule."
+    "aboveSma": true,
+    "recoveryOk": true,
+    "targetLeverage": 1,
+    "activeEntryClose": 3770.89990234375,
+    "activeEntryDate": "2026-12-03",
+    "activeEntryLeverage": 1,
+    "activeEntryPnl": 0.013047335274511074,
+    "explanation": "Recovery tier3 armed at 1x max (lead guard passed)."
   },
   "provisional_signal": {
     "latest": {
       "date": "2026-12-04",
-      "close": 3740.10009765625
+      "close": 3820.10009765625
     },
-    "latestSma": 3759.494982910156,
+    "latestSma": 3767.4799926757814,
     "highWater": 5318.39990234375,
     "highWaterDate": "2026-01-29",
-    "latestDd": -0.2967621528407376,
+    "latestDd": -0.28172003463433026,
     "regime": "tier3",
     "entryClose": 3770.89990234375,
     "entryDate": "2026-12-03",
     "recoveryTarget": 4336.534887695312,
-    "aboveSma": false,
+    "aboveSma": true,
     "recoveryOk": true,
     "targetLeverage": 1,
-    "activeEntryClose": 3740.10009765625,
-    "activeEntryDate": "2026-12-04",
+    "activeEntryClose": 3770.89990234375,
+    "activeEntryDate": "2026-12-03",
     "activeEntryLeverage": 1,
-    "activeEntryPnl": 0.0,
+    "activeEntryPnl": 0.013047335274511074,
     "explanation": "Recovery tier3 armed at 1x max (lead guard passed)."
   },
   "trade_alert_state": {
     "last_observed_asof": "2026-12-04",
-    "last_observed_target_leverage": 0,
-    "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-04T15:38:37Z",
-    "last_email_sent_on": "2026-12-03",
+    "last_observed_target_leverage": 1,
+    "last_observed_target_label": "1x",
+    "last_checked_at_utc": "2026-12-04T22:56:45Z",
+    "last_email_sent_on": "2026-12-04",
+    "last_email_sent_timezone": "Europe/London",
     "last_transition": {
-      "id": "2026-12-03:1->2026-12-03:0",
-      "detected_at_utc": "2026-12-03T21:18:46Z",
-      "previous_asof": "2026-12-03",
-      "current_asof": "2026-12-03",
-      "old_target_leverage": 1,
-      "new_target_leverage": 0,
-      "old_target_label": "1x",
-      "new_target_label": "cash",
-      "email_sent": false,
+      "id": "2026-12-04:0->2026-12-04:1",
+      "detected_at_utc": "2026-12-04T22:56:45Z",
+      "previous_asof": "2026-12-04",
+      "current_asof": "2026-12-04",
+      "old_target_leverage": 0,
+      "new_target_leverage": 1,
+      "old_target_label": "cash",
+      "new_target_label": "1x",
+      "email_sent": true,
       "email_error": null,
-      "email_skipped_reason": "Signal changed (1x -> cash) but an alert email was already sent today (2026-12-03 UK)."
+      "email_skipped_reason": null
     }
   }
 }

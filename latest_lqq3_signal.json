@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-04T15:38:38Z",
+  "generated_at_utc": "2026-12-04T22:56:49Z",
   "data_asof": "2026-12-04",
   "daily_rows": 3511,
-  "quote_price": 22150.58984375,
+  "quote_price": 22371.0,
   "quote_timestamp": "2026-12-04",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_yahoo": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/LQQ3.L?period1=0&period2=1796485118&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/LQQ3.L?period1=0&period2=1796511408&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     }
@@ -26,12 +26,12 @@
   "official_signal": {
     "latest": {
       "date": "2026-12-04",
-      "close": 22150.58984375
+      "close": 22371.0
     },
-    "latestSma": 22822.9044921875,
+    "latestSma": 22833.925,
     "highWater": 37632.0,
     "highWaterDate": "2026-06-02",
-    "latestDd": -0.4113895130806229,
+    "latestDd": -0.40553252551020413,
     "regime": "tier3",
     "entryClose": 23445.0,
     "entryDate": "2026-12-01",
@@ -48,12 +48,12 @@
   "provisional_signal": {
     "latest": {
       "date": "2026-12-04",
-      "close": 22150.58984375
+      "close": 22371.0
     },
-    "latestSma": 22702.083984375,
+    "latestSma": 22724.125,
     "highWater": 37632.0,
     "highWaterDate": "2026-06-02",
-    "latestDd": -0.4113895130806229,
+    "latestDd": -0.40553252551020413,
     "regime": "tier3",
     "entryClose": 23445.0,
     "entryDate": "2026-12-01",
@@ -71,9 +71,8 @@
     "last_observed_asof": "2026-12-04",
     "last_observed_target_leverage": 0,
     "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-04T15:38:38Z",
+    "last_checked_at_utc": "2026-12-04T22:56:49Z",
     "last_email_sent_on": "2026-12-04",
-    "last_email_sent_timezone": "Europe/London",
     "last_transition": {
       "id": "2026-12-04:1->2026-12-04:0",
       "detected_at_utc": "2026-12-04T15:38:38Z",
