@@ -1,10 +1,24 @@
 {
-  "generated_at_utc": "2026-12-04T06:56:23Z",
+  "generated_at_utc": "2026-12-04T10:28:17Z",
   "window_days": 7,
-  "score": 7,
-  "label": "Bullish",
-  "explanation": "7/10 is bullish from a 7-day headline keyword scan. Bullish drivers: Asian stocks mostly rise after a tech-led rebound on Wall Street - Yahoo Finance; Stock Market Today, Dec. 3: Wall Street's AI Trade Takes a Turn as Cybersecurity Stocks Surge and Nvidia CEO Faces Congress - Nasdaq. Bearish offsets: Tech Selloff Drags S&P 500 Futures Lower as Wall Street Awaits November Jobs Report, Weighs Huang Fallout - BigGo Finance.",
+  "score": 6,
+  "label": "Neutral",
+  "explanation": "6/10 is neutral from a 7-day headline keyword scan. Bullish drivers: Asian stocks mostly rise after a tech-led rebound on Wall Street - Yahoo Finance. Bearish offsets: US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&P, Nasdaq, Wall Street; Stocks Falls as OpenAI Revenue Fears Spark Another Tech Rout.",
   "articles": [
+    {
+      "title": "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&P, Nasdaq, Wall Street",
+      "source": "Yahoo Finance S&P 500",
+      "url": "https://investorshub.advfn.com/market-news/article/41253/us-stock-futures-fall-as-openai-revenue-concerns-and-bitcoin-sell-off-weigh-on-markets-ahead-of-jobs-report-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+      "published": "2026-12-04T09:42:35Z",
+      "tone": "bearish"
+    },
+    {
+      "title": "Stocks Falls as OpenAI Revenue Fears Spark Another Tech Rout",
+      "source": "Yahoo Finance S&P 500",
+      "url": "https://finance.yahoo.com/m/f8435e45-81be-3f26-9f9c-cda44356c95e/stocks-falls-as-openai.html?.tsrc=rss",
+      "published": "2026-12-04T09:53:35Z",
+      "tone": "bearish"
+    },
     {
       "title": "Tech Selloff Drags S&P 500 Futures Lower as Wall Street Awaits November Jobs Report, Weighs Huang Fallout - BigGo Finance",
       "source": "BigGo Finance",
@@ -13,31 +27,17 @@
       "tone": "bearish"
     },
     {
+      "title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump Calls for Lower Interest Rates Ahead of Nove - Benzinga",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPcnl4akJ4eHZ4VXRNQ05wRHE0amdVbG8yTjROVjhNcUdhdUk5QXllcm1OR2FBRnA1cHNxbE1IT0tTTmJIeXY1RHI0WGtTQi03RTY2N1doRDZGV01BZ2hSYkd2SlpRR0hkRHhNekxrTXg5WUxNeFBpQzZPb1ZIOVk3OEF0a2lNQmVTYzVqRC1MQlo3QU9DSXVwQnRqeXJ1eV8zdzVMR2NOXzlqYzk1dzZPdHh1VXo0R3lKQ3A1QTJsN3ZrakZrYWtVM2JnZHJ0UjJVSkNUdGdCZFFNejA4UnR3ZHRFMDNTTkg1ZFBIcnlYWkpTcEV6azY1TE91ZFhqdHNZRjcydEY3aEtycWdUVXlZTXpXLVgydGl3Q0pJeUtTTUxKUTVJ?oc=5",
+      "published": "2026-12-04T09:41:00Z",
+      "tone": "bearish"
+    },
+    {
       "title": "Asian stocks mostly rise after a tech-led rebound on Wall Street - Yahoo Finance",
       "source": "Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONlRYOHlVNktnZHlhbVVBVzR2ZkpxZ2VFVmRzZlZzX3JKMkRPcVJ4SHJqakVwMzItTFByanNVZXJFQ0MzN0NqVmxBb3dWcG1KazZfaHhRMkZ2am5PVDhfd0dtU29mWkJEMl8wZGIwNnF1SU5LRk0tdzhmNkdmdGhtd3dsUlVaaktrUzZscm0xdXY5OFNVT2ltU3g4ODZWbkR1TkJZ?oc=5",
       "published": "2026-12-02T04:33:00Z",
-      "tone": "bullish"
-    },
-    {
-      "title": "Stock Market Today, Dec. 3: Wall Street's AI Trade Takes a Turn as Cybersecurity Stocks Surge and Nvidia CEO Faces Congress - Nasdaq",
-      "source": "Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMDJJdlh5V21najRTOFRySVRrVFZsa25aMkhyWExPSDRCNi1aRjJpb0xMU0hVZDhsV2JKYXhNWGlkRWZKYk1pQmswTmUyMGlsQzY3am9FMlNHYmJKd2N0emJxS1A3S2dXNk5oTDJVNGtCenhEcGpEM0NpZVVjbWcwMllKQVdXcXZqcm9iem5UM1dOUFBLdGQxS05GSUV1akVrVWhodUJwNVZqOFdwb3Vydnd1U0tqbWpjWG9Zbw?oc=5",
-      "published": "2026-12-03T17:42:00Z",
-      "tone": "bullish"
-    },
-    {
-      "title": "Wall Street Is Missing the Bigger Picture on Marvell Technology's AI Surge - The Motley Fool",
-      "source": "The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQnpjTllCV0NWRExlWEQzTFFIaWFkNi1qS3Z6WW5ES1VNcUQ1TkI2eHhQLTRVRmRCRlFZQzhCZWNiY0E5VmZIcUFXSThnRkQ1X090eE05ckFyT3Q1V0dkaVNsQk9HdW1IWHMzbmxocFNpaTdjQXRkLWRVZzd2SUpIbi1qSUE2Y3pxcVVHdWFBX2RPcXI3MWN4TU5FaktULVpXN3lzRFVpMW5zR01GOTVPX1Q5cmxKZGs?oc=5",
-      "published": "2026-12-02T19:19:02Z",
-      "tone": "bullish"
-    },
-    {
-      "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
-      "published": "2026-12-04T04:57:36Z",
       "tone": "bullish"
     }
   ],
@@ -48,7 +48,7 @@
         "ok": true,
         "status": 200,
         "name": "Yahoo Finance S&P 500",
-        "articles": 18
+        "articles": 17
       },
       {
         "url": "https://feeds.content.dowjones.io/public/rss/mw_marketpulse",
@@ -69,10 +69,10 @@
         "ok": true,
         "status": 200,
         "name": "Google News market query",
-        "articles": 66
+        "articles": 71
       }
     ],
-    "headline_count": 114,
+    "headline_count": 118,
     "method": "RSS headlines from the last 7 days scored with weighted bullish/bearish keyword lists."
   },
   "limitations": [
