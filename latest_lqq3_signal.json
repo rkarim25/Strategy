@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-09T06:23:05Z",
-  "data_asof": "2026-12-07",
-  "daily_rows": 3512,
-  "quote_price": 20882.0,
-  "quote_timestamp": "2026-12-07",
+  "generated_at_utc": "2026-12-09T21:56:45Z",
+  "data_asof": "2026-12-09",
+  "daily_rows": 3514,
+  "quote_price": 21708.0,
+  "quote_timestamp": "2026-12-09",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_yahoo": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/LQQ3.L?period1=0&period2=1796883784&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/LQQ3.L?period1=0&period2=1796939805&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     }
@@ -25,13 +25,13 @@
   },
   "official_signal": {
     "latest": {
-      "date": "2026-12-07",
-      "close": 20882.0
+      "date": "2026-12-09",
+      "close": 21708.0
     },
-    "latestSma": 22649.675,
+    "latestSma": 22231.075,
     "highWater": 37632.0,
     "highWaterDate": "2026-06-02",
-    "latestDd": -0.44509991496598644,
+    "latestDd": -0.4231505102040817,
     "regime": "tier3",
     "entryClose": 23445.0,
     "entryDate": "2026-12-01",
@@ -47,13 +47,13 @@
   },
   "provisional_signal": {
     "latest": {
-      "date": "2026-12-07",
-      "close": 20882.0
+      "date": "2026-12-09",
+      "close": 21708.0
     },
-    "latestSma": 22467.475,
+    "latestSma": 21982.125,
     "highWater": 37632.0,
     "highWaterDate": "2026-06-02",
-    "latestDd": -0.44509991496598644,
+    "latestDd": -0.4231505102040817,
     "regime": "tier3",
     "entryClose": 23445.0,
     "entryDate": "2026-12-01",
@@ -68,10 +68,10 @@
     "explanation": "3x tier is armed, but lead guard failed; using base cash/1x rule."
   },
   "trade_alert_state": {
-    "last_observed_asof": "2026-12-07",
+    "last_observed_asof": "2026-12-09",
     "last_observed_target_leverage": 0,
     "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-09T06:23:05Z",
+    "last_checked_at_utc": "2026-12-09T21:56:45Z",
     "last_email_sent_on": "2026-12-07",
     "last_transition": {
       "id": "2026-12-03:1->2026-12-07:0",
