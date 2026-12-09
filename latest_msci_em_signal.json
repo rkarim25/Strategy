@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-08T19:14:44Z",
+  "generated_at_utc": "2026-12-09T05:12:33Z",
   "data_asof": "2026-12-08",
   "daily_rows": 5952,
-  "quote_price": 58.40879821777344,
+  "quote_price": 58.41999816894531,
   "quote_timestamp": "2026-12-08",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_yahoo": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/EEM?period1=0&period2=1796843684&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/EEM?period1=0&period2=1796879553&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     }
@@ -26,12 +26,12 @@
   "official_signal": {
     "latest": {
       "date": "2026-12-08",
-      "close": 58.40879821777344
+      "close": 58.41999816894531
     },
-    "latestSma": 58.77893962860107,
+    "latestSma": 58.77949962615967,
     "highWater": 71.20999908447266,
     "highWaterDate": "2026-06-22",
-    "latestDd": -0.179766901155466,
+    "latestDd": -0.17960962055841678,
     "regime": "tier2",
     "entryClose": 67.56999969482422,
     "entryDate": "2026-07-06",
@@ -39,7 +39,7 @@
     "aboveSma": false,
     "recoveryOk": true,
     "targetLeverage": 1,
-    "activeEntryClose": 58.40879821777344,
+    "activeEntryClose": 58.41999816894531,
     "activeEntryDate": "2026-12-08",
     "activeEntryLeverage": 1,
     "activeEntryPnl": 0.0,
@@ -48,12 +48,12 @@
   "provisional_signal": {
     "latest": {
       "date": "2026-12-08",
-      "close": 58.40879821777344
+      "close": 58.41999816894531
     },
-    "latestSma": 58.67087955474854,
+    "latestSma": 58.671999549865724,
     "highWater": 71.20999908447266,
     "highWaterDate": "2026-06-22",
-    "latestDd": -0.179766901155466,
+    "latestDd": -0.17960962055841678,
     "regime": "tier2",
     "entryClose": 67.56999969482422,
     "entryDate": "2026-07-06",
@@ -61,7 +61,7 @@
     "aboveSma": false,
     "recoveryOk": true,
     "targetLeverage": 1,
-    "activeEntryClose": 58.40879821777344,
+    "activeEntryClose": 58.41999816894531,
     "activeEntryDate": "2026-12-08",
     "activeEntryLeverage": 1,
     "activeEntryPnl": 0.0,
@@ -71,9 +71,8 @@
     "last_observed_asof": "2026-12-08",
     "last_observed_target_leverage": 1,
     "last_observed_target_label": "1x",
-    "last_checked_at_utc": "2026-12-08T19:14:44Z",
+    "last_checked_at_utc": "2026-12-09T05:12:33Z",
     "last_email_sent_on": "2026-12-08",
-    "last_email_sent_timezone": "Europe/London",
     "last_transition": {
       "id": "2026-12-07:0->2026-12-08:1",
       "detected_at_utc": "2026-12-08T19:14:44Z",
