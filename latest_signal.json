@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-10T10:08:01Z",
-  "data_asof": "2026-12-09",
+  "generated_at_utc": "2026-12-10T23:41:58Z",
+  "data_asof": "2026-12-10",
   "daily_rows": 7547,
-  "quote_price": 7258.06982421875,
-  "quote_timestamp": "2026-12-09",
+  "quote_price": 7046.56982421875,
+  "quote_timestamp": "2026-12-10",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_worker": {
@@ -29,13 +29,13 @@
   },
   "official_signal": {
     "latest": {
-      "date": "2026-12-09",
-      "close": 7258.06982421875
+      "date": "2026-12-10",
+      "close": 7046.56982421875
     },
-    "latestSma": 7322.4939453125,
+    "latestSma": 7293.853442382812,
     "highWater": 7818.93017578125,
     "highWaterDate": "2026-10-06",
-    "latestDd": -0.07173108583316645,
+    "latestDd": -0.09878082220952022,
     "regime": "tier2",
     "entryClose": 6575.31982421875,
     "entryDate": "2026-04-01",
@@ -51,31 +51,31 @@
   },
   "provisional_signal": {
     "latest": {
-      "date": "2026-12-09",
-      "close": 7258.06982421875
+      "date": "2026-12-10",
+      "close": 7046.56982421875
     },
-    "latestSma": 7304.428442382812,
+    "latestSma": 7266.561938476562,
     "highWater": 7818.93017578125,
     "highWaterDate": "2026-10-06",
-    "latestDd": -0.07173108583316645,
+    "latestDd": -0.09878082220952022,
     "regime": "tier2",
     "entryClose": 6575.31982421875,
     "entryDate": "2026-04-01",
     "recoveryTarget": 9205.44775390625,
     "aboveSma": false,
-    "recoveryOk": true,
-    "targetLeverage": 2,
-    "activeEntryClose": 6575.31982421875,
-    "activeEntryDate": "2026-04-01",
-    "activeEntryLeverage": 2,
-    "activeEntryPnl": 0.1038352533796516,
-    "explanation": "2x recovery tier is active and price is inside the 0.75% SMA20 lead guard."
+    "recoveryOk": false,
+    "targetLeverage": 0,
+    "activeEntryClose": null,
+    "activeEntryDate": null,
+    "activeEntryLeverage": null,
+    "activeEntryPnl": null,
+    "explanation": "2x tier is armed, but lead guard failed; using base cash/1x rule."
   },
   "trade_alert_state": {
-    "last_observed_asof": "2026-12-09",
+    "last_observed_asof": "2026-12-10",
     "last_observed_target_leverage": 0,
     "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-10T10:08:01Z",
+    "last_checked_at_utc": "2026-12-10T23:41:58Z",
     "last_email_sent_on": "2026-12-04",
     "last_transition": {
       "id": "2026-12-04:2->2026-12-04:0",
