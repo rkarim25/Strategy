@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T23:41:59Z",
+  "generated_at_utc": "2026-12-11T10:42:19Z",
   "data_asof": "2026-12-10",
   "daily_rows": 7547,
   "quote_price": 25980.1171875,
@@ -30,12 +30,12 @@
   "official_signal": {
     "latest": {
       "date": "2026-12-10",
-      "close": 25980.1171875
+      "close": 25980.119140625
     },
-    "latestSma": 26863.4484375,
+    "latestSma": 26863.44853515625,
     "highWater": 31224.470703125,
     "highWaterDate": "2026-10-06",
-    "latestDd": -0.16795652248158477,
+    "latestDd": -0.16795645993048447,
     "regime": "tier2",
     "entryClose": 28776.80078125,
     "entryDate": "2026-08-03",
@@ -54,7 +54,7 @@
       "date": "2026-12-10",
       "close": 25980.1171875
     },
-    "latestSma": 26747.99482421875,
+    "latestSma": 26747.994921875,
     "highWater": 31224.470703125,
     "highWaterDate": "2026-10-06",
     "latestDd": -0.16795652248158477,
@@ -75,9 +75,8 @@
     "last_observed_asof": "2026-12-10",
     "last_observed_target_leverage": 0,
     "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-10T23:41:59Z",
+    "last_checked_at_utc": "2026-12-11T10:42:19Z",
     "last_email_sent_on": "2026-12-10",
-    "last_email_sent_timezone": "Europe/London",
     "last_transition": {
       "id": "2026-12-09:2->2026-12-10:0",
       "detected_at_utc": "2026-12-10T23:41:59Z",

@@ -1,44 +1,44 @@
 {
-  "generated_at_utc": "2026-12-10T23:42:04Z",
+  "generated_at_utc": "2026-12-11T10:42:24Z",
   "window_days": 7,
-  "score": 4,
-  "label": "Neutral",
-  "explanation": "4/10 is neutral from a 7-day headline keyword scan. Bullish drivers: S&P 500 (SPX) rebounds as Wall Street banks forecast further gains in 2027 - Beinsure; Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher - Bozeman Daily Chronicle. Bearish offsets: Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets; Update: US Equity Indexes Plunge as Sticky Core Inflation Backs Fed's Hawkish Pivot, Third-Biggest Datacenter Buildout Halted.",
+  "score": 3,
+  "label": "Bearish",
+  "explanation": "3/10 is bearish from a 7-day headline keyword scan. Bullish drivers: Nvidia stock erases gains sparked by Jensen Huang\u2019s surprise return. Bearish offsets: JPMorgan Just Dropped 11% in a Month, but Its CFO Calls It \u201cGood Volatile.\u201d Time to Load Up?; Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle.",
   "articles": [
     {
-      "title": "Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets",
+      "title": "JPMorgan Just Dropped 11% in a Month, but Its CFO Calls It \u201cGood Volatile.\u201d Time to Load Up?",
       "source": "Yahoo Finance S&P 500",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/?.tsrc=rss",
-      "published": "2026-12-10T22:36:41Z",
+      "url": "https://www.tikr.com/blog/jpmorgan-just-dropped-11-in-a-month-but-its-cfo-calls-it-good-volatile-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-qj2j6j6h&.tsrc=rss",
+      "published": "2026-12-11T04:59:54Z",
       "tone": "bearish"
     },
     {
-      "title": "Update: US Equity Indexes Plunge as Sticky Core Inflation Backs Fed's Hawkish Pivot, Third-Biggest Datacenter Buildout Halted",
+      "title": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
       "source": "Yahoo Finance S&P 500",
-      "url": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-plunge-sticky-222700047.html?.tsrc=rss",
-      "published": "2026-12-10T22:27:00Z",
+      "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures-fall-after.html?.tsrc=rss",
+      "published": "2026-12-11T04:04:11Z",
       "tone": "bearish"
+    },
+    {
+      "title": "World shares sink after inflation report sends US stocks tumbling, while Brent crude falls 5%",
+      "source": "Yahoo Finance S&P 500",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-sink-inflation-report-044126250.html?.tsrc=rss",
+      "published": "2026-12-11T04:41:26Z",
+      "tone": "bearish"
+    },
+    {
+      "title": "Nvidia stock erases gains sparked by Jensen Huang\u2019s surprise return",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
+      "published": "2026-12-10T21:03:54Z",
+      "tone": "bullish"
     },
     {
       "title": "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries",
       "source": "Yahoo Finance S&P 500",
       "url": "https://www.cnn.com/2026/12/10/investing/wall-street-faces-rate-hike-reality?.tsrc=rss",
-      "published": "2026-12-10T22:36:44Z",
+      "published": "2026-12-11T03:55:42Z",
       "tone": "bearish"
-    },
-    {
-      "title": "S&P 500 (SPX) rebounds as Wall Street banks forecast further gains in 2027 - Beinsure",
-      "source": "Beinsure",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZHNOSGFGdmpCTUxSV3V1ZlFBbldnbU9SaC1rdTY5QWt1elIyVDJHWkZla2EzbzZpZkx6TkNidC1wNVBDdFRmT3gzSG9vZEhjZHJCUXlPTlIzMzVtYjF1RkpVbS1yS3pjdnNmOHlqYUFkeHh3TVhKNUp1dnhNc3FrSmpPSQ?oc=5",
-      "published": "2026-12-08T22:08:10Z",
-      "tone": "bullish"
-    },
-    {
-      "title": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher - Bozeman Daily Chronicle",
-      "source": "Bozeman Daily Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVzlvMEpPdnEtUGFVTmttdmFCcFpPdy1sOFd1OFNWYXFsNkJIbFpJTHdjbDFtTkc3SnZ0WXRMWVRuUGwtQjBOcml0cUNTWWJTMWdKUnB3TmtpTm9MTTNBcENOcHBsLUdfY1Z5dnJLQ3V1dEp1NVFESnUydTVXVFVHUUdud3JQTzZmOElqSTJIZ2R1V0hJazJLRF9HREVnTTM2SWZpaGEtdFJ5WTZLYmxpSUxVaUNwQTVQZEtQZzc0QlZSOVdONlpzMHlpUU1ESk1fYjZvUVQ1LWpEb2JCdlVOUFJCTV9faWpLZTBNeUZwcUNjSGlrTEV3bWMzWm4yQQ?oc=5",
-      "published": "2026-12-08T21:59:00Z",
-      "tone": "bullish"
     }
   ],
   "data_source": {
