@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-11T10:42:20Z",
+  "generated_at_utc": "2026-12-11T11:22:09Z",
   "data_asof": "2026-12-11",
   "daily_rows": 9852,
-  "quote_price": 25076.919921875,
+  "quote_price": 25133.859375,
   "quote_timestamp": "2026-12-11",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_yahoo": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGDAXI?period1=0&period2=1797072140&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGDAXI?period1=0&period2=1797074529&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     }
@@ -26,12 +26,12 @@
   "official_signal": {
     "latest": {
       "date": "2026-12-11",
-      "close": 25076.919921875
+      "close": 25133.859375
     },
-    "latestSma": 25551.99208984375,
+    "latestSma": 25554.8390625,
     "highWater": 26771.880859375,
     "highWaterDate": "2026-11-12",
-    "latestDd": -0.0633112386239556,
+    "latestDd": -0.061184400639576086,
     "regime": "tier2",
     "entryClose": 21961.970703125,
     "entryDate": "2025-04-23",
@@ -48,12 +48,12 @@
   "provisional_signal": {
     "latest": {
       "date": "2026-12-11",
-      "close": 25076.919921875
+      "close": 25133.859375
     },
-    "latestSma": 25475.9060546875,
+    "latestSma": 25481.6,
     "highWater": 26771.880859375,
     "highWaterDate": "2026-11-12",
-    "latestDd": -0.0633112386239556,
+    "latestDd": -0.061184400639576086,
     "regime": "tier2",
     "entryClose": 21961.970703125,
     "entryDate": "2025-04-23",
@@ -71,9 +71,8 @@
     "last_observed_asof": "2026-12-11",
     "last_observed_target_leverage": 0,
     "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-11T10:42:20Z",
+    "last_checked_at_utc": "2026-12-11T11:22:09Z",
     "last_email_sent_on": "2026-12-11",
-    "last_email_sent_timezone": "Europe/London",
     "last_transition": {
       "id": "2026-12-09:1->2026-12-11:0",
       "detected_at_utc": "2026-12-11T10:42:20Z",

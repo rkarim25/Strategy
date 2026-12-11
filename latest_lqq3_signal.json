@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-11T10:42:23Z",
+  "generated_at_utc": "2026-12-11T11:22:09Z",
   "data_asof": "2026-12-11",
   "daily_rows": 3516,
-  "quote_price": 20050.755859375,
+  "quote_price": 19965.0,
   "quote_timestamp": "2026-12-11",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_yahoo": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/LQQ3.L?period1=0&period2=1797072143&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/LQQ3.L?period1=0&period2=1797074529&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     }
@@ -26,12 +26,12 @@
   "official_signal": {
     "latest": {
       "date": "2026-12-11",
-      "close": 20050.755859375
+      "close": 19965.0
     },
-    "latestSma": 21698.26279296875,
+    "latestSma": 21693.975,
     "highWater": 37632.0,
     "highWaterDate": "2026-06-02",
-    "latestDd": -0.46718867295453337,
+    "latestDd": -0.46946747448979587,
     "regime": "tier3",
     "entryClose": 23445.0,
     "entryDate": "2026-12-01",
@@ -48,12 +48,12 @@
   "provisional_signal": {
     "latest": {
       "date": "2026-12-11",
-      "close": 20050.755859375
+      "close": 19965.0
     },
-    "latestSma": 21490.3505859375,
+    "latestSma": 21481.775,
     "highWater": 37632.0,
     "highWaterDate": "2026-06-02",
-    "latestDd": -0.46718867295453337,
+    "latestDd": -0.46946747448979587,
     "regime": "tier3",
     "entryClose": 23445.0,
     "entryDate": "2026-12-01",
@@ -71,7 +71,7 @@
     "last_observed_asof": "2026-12-11",
     "last_observed_target_leverage": 0,
     "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-11T10:42:23Z",
+    "last_checked_at_utc": "2026-12-11T11:22:09Z",
     "last_email_sent_on": "2026-12-07",
     "last_transition": {
       "id": "2026-12-03:1->2026-12-07:0",
