@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-15T15:09:53Z",
+  "generated_at_utc": "2026-12-15T15:54:38Z",
   "data_asof": "2026-12-15",
   "daily_rows": 6599,
-  "quote_price": 3715.60009765625,
+  "quote_price": 3712.699951171875,
   "quote_timestamp": "2026-12-15",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_yahoo_gold": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=0&period2=1797433792&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=0&period2=1797436478&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     },
@@ -31,12 +31,12 @@
   "official_signal": {
     "latest": {
       "date": "2026-12-15",
-      "close": 3716.10009765625
+      "close": 3712.699951171875
     },
-    "latestSma": 3700.0900024414063,
+    "latestSma": 3699.9199951171877,
     "highWater": 5318.39990234375,
     "highWaterDate": "2026-01-29",
-    "latestDd": -0.30127478830265986,
+    "latestDd": -0.3019141058693732,
     "regime": "tier3",
     "entryClose": 3770.89990234375,
     "entryDate": "2026-12-03",
@@ -47,18 +47,18 @@
     "activeEntryClose": 3770.89990234375,
     "activeEntryDate": "2026-12-03",
     "activeEntryLeverage": 1,
-    "activeEntryPnl": -0.014532288341422173,
+    "activeEntryPnl": -0.015433968728711611,
     "explanation": "Recovery tier3 armed at 1x max (lead guard passed)."
   },
   "provisional_signal": {
     "latest": {
       "date": "2026-12-15",
-      "close": 3715.60009765625
+      "close": 3712.699951171875
     },
-    "latestSma": 3692.660009765625,
+    "latestSma": 3692.3449951171874,
     "highWater": 5318.39990234375,
     "highWaterDate": "2026-01-29",
-    "latestDd": -0.30136880154144985,
+    "latestDd": -0.3019141058693732,
     "regime": "tier3",
     "entryClose": 3770.89990234375,
     "entryDate": "2026-12-03",
@@ -69,14 +69,14 @@
     "activeEntryClose": 3770.89990234375,
     "activeEntryDate": "2026-12-03",
     "activeEntryLeverage": 1,
-    "activeEntryPnl": -0.014664882685729519,
+    "activeEntryPnl": -0.015433968728711611,
     "explanation": "Recovery tier3 armed at 1x max (lead guard passed)."
   },
   "trade_alert_state": {
     "last_observed_asof": "2026-12-15",
     "last_observed_target_leverage": 1,
     "last_observed_target_label": "1x",
-    "last_checked_at_utc": "2026-12-15T15:09:53Z",
+    "last_checked_at_utc": "2026-12-15T15:54:38Z",
     "last_email_sent_on": "2026-12-04",
     "last_transition": {
       "id": "2026-12-04:0->2026-12-04:1",
