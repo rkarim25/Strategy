@@ -1,44 +1,44 @@
 {
-  "generated_at_utc": "2026-12-12T11:41:55Z",
+  "generated_at_utc": "2026-12-15T03:03:53Z",
   "window_days": 7,
-  "score": 4,
+  "score": 6,
   "label": "Neutral",
-  "explanation": "4/10 is neutral from a 7-day headline keyword scan. Bullish drivers: Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance; Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher - BNN Bloomberg. Bearish offsets: Wall Street selloff deepens as Dow slides below 50,000, Nasdaq drops 3% - Yahoo Finance; US Stock Market Today: Dow Jones, S&P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo.",
+  "explanation": "6/10 is neutral from a 7-day headline keyword scan. Bullish drivers: U.S. Stock Futures Signal Modest Gains Following Semiconductor and Airline Rally: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance UK; Oracle beats on earnings and guidance as cloud revenue jumps 80%. Bearish offsets: Stock Market Today, Dec. 14: IREN Falls Amid Sector-Wide Sell-Off and a $6 Billion Funding Gap; Stellantis stock falls as automaker cuts North American production to reduce inventories, costs.",
   "articles": [
     {
-      "title": "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance",
+      "title": "Stock Market Today, Dec. 14: IREN Falls Amid Sector-Wide Sell-Off and a $6 Billion Funding Gap",
       "source": "Yahoo Finance S&P 500",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/?.tsrc=rss",
-      "published": "2026-12-11T22:50:02Z",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-iren-falls-amid-sector-wide-sell-off-and-a-usd6-billion-funding-gap/?.tsrc=rss",
+      "published": "2026-12-14T23:05:43Z",
+      "tone": "bearish"
+    },
+    {
+      "title": "U.S. Stock Futures Signal Modest Gains Following Semiconductor and Airline Rally: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance UK",
+      "source": "Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMF9qSFQ1Q2tTVzJWRDBJeDFDQm5KNnJkOEo5cFZvZHBWaTNnaTZyMlR6SHllaER6X1dzUG9WV0NxUGJZTzNSOGE5aklkOUNvMVM4cDZJWUNFY0s5NEVyWXRuNjVTRUVpZjBfd1ZLbXF5bV9lVHNObVlUM0hRZU5RMW1zb1Q?oc=5",
+      "published": "2026-12-14T14:12:19Z",
       "tone": "bullish"
     },
     {
-      "title": "Wall Street selloff deepens as Dow slides below 50,000, Nasdaq drops 3% - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaDk4OHN0R0dTZUpOSTgtRUpBcUdzT3Bjell4dmxHajUtcnF4eXI1bkVFVmxWOUl6VVd3djJfQkkzQnA0SlRkMi1aaWxINTFqcWkzNXIzZ1VRNFFqYkhWa0ExbnFtUTFzSHhWZDVWUnUyV1RUVVJMUmxDWXdjNWtyMFdfaEp2TnRGblBlZTVaZU9QZ1hjd2tV?oc=5",
-      "published": "2026-12-10T00:40:00Z",
-      "tone": "bearish"
-    },
-    {
-      "title": "US Stock Market Today: Dow Jones, S&P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
-      "source": "Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWnBpb3Y3MVpfMzRaMlU0NDJFZ1Y0akYxR1hEMjNlQ2pLbzk3WWFKTFJWU3lHX29CUWVkTU9hS1E1eVJaNDZqYkV4YW5aNFpsaUdKYkhlQXUtRG1nSmVOQW5nQVV4eXV4STRQVlZ3QVo1VWE0ZXNFU2V1X0Y2Q1Bfam54VGlKLXowYkdNQnlMNXBSbGdKbEp2cUhkYlpKU0JPcnlHcTA2UVR2YjBVYTY1bGQ3WEUzZDFXeEpsVkRvLUl5elk4b3RFZXBSNmhTRF9iMlVFZ1NpVjdRUHd6TEFYLW9CdUJwQmJPQlU0RnRqanFTUi00LWd4VGJuR09FRWlS?oc=5",
-      "published": "2026-12-11T03:13:25Z",
-      "tone": "bearish"
-    },
-    {
-      "title": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher - BNN Bloomberg",
-      "source": "BNN Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa1VwSFg2ZlVBeFBOcHJhdVh4MWFxTWFfZjljNTRKT1hvNFhpWTJ1VlBfaFc3QVk1TTRZUzlrUzhyalVzdjR3RHpFazJvS3BDMHFxNk02YXVuVlZFcUo2b05CUXlXNWZKbXFxYzk5RWpRSWRQZ0cwRk5RWjdYLTdZNE5iNU1ZSFo1RnQycUtpRmpTZ2dEVXU2VGg2QlE?oc=5",
-      "published": "2026-12-08T21:10:06Z",
+      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "published": "2026-12-14T23:51:05Z",
       "tone": "bullish"
     },
     {
-      "title": "The S&P 500 sinks 2.9%, Dow drops 1,500 in Wall Street wipeout as inflation stays high - The Journal Gazette",
-      "source": "The Journal Gazette",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZS1oT3ZTbzZnSzhvVkZ3VVAtM1ktaEdPTWF0WFczbkpzWlpkYmJBVUltdUZuQ1NPbWZCUTV6bng1ZG9LeEIwQnAxOF93dXd1elhOZUZmb0pyZTVhdUZSc0VwN0lHLS03YVVvVlZFNHBoRGJhUmdRY3hlTzBfU215S1FZUG5ZM2pCMG1lOTBtdmluaGtubnQ4Z0xrZU9QMkduM0hsUjJUQW1lVGd4VUxULVcyNWlSb3hoZWR1dmNzMzVIdjgtWDBBZEdCRE5OMklrcWRkZGVHeGxsTDByc2N1VXJaNkN5b0FC?oc=5",
-      "published": "2026-12-10T23:30:00Z",
+      "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+      "published": "2026-12-14T21:18:33Z",
       "tone": "bearish"
+    },
+    {
+      "title": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher - AP News",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbENlR25LeGY5bHFtazZOWTlBUUJlV2J4X3QwRFNjMzg1LUpEYkx3LWtaTHRkajE2dlNEQkYxLWNQTWpoM29rdDFJMXFsWndUWmVDQk8tamp4dzgtdktDNEx6THpOT2FCdGZtQ1BzeTRKV0U0ZUltTnlNN2hSd3ZvdlRBb3Rhb2NlS2o5aVZoUm1QMTRaTTlNcW1pTmo?oc=5",
+      "published": "2026-12-08T18:29:41Z",
+      "tone": "bullish"
     }
   ],
   "data_source": {
@@ -62,17 +62,17 @@
         "ok": true,
         "status": 200,
         "name": "CNBC Markets",
-        "articles": 29
+        "articles": 30
       },
       {
         "url": "https://news.google.com/rss/search?q=%28S%26P%20500%20OR%20stock%20market%20OR%20Wall%20Street%29%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
         "ok": true,
         "status": 200,
         "name": "Google News market query",
-        "articles": 83
+        "articles": 87
       }
     ],
-    "headline_count": 131,
+    "headline_count": 136,
     "method": "RSS headlines from the last 7 days scored with weighted bullish/bearish keyword lists."
   },
   "limitations": [
