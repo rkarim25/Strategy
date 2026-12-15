@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-15T03:03:49Z",
-  "data_asof": "2026-12-14",
-  "daily_rows": 7546,
-  "quote_price": 6984.580078125,
-  "quote_timestamp": "2026-12-14",
+  "generated_at_utc": "2026-12-15T15:09:51Z",
+  "data_asof": "2026-12-15",
+  "daily_rows": 7547,
+  "quote_price": 6978.89013671875,
+  "quote_timestamp": "2026-12-15",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_worker": {
@@ -29,13 +29,13 @@
   },
   "official_signal": {
     "latest": {
-      "date": "2026-12-14",
-      "close": 6984.580078125
+      "date": "2026-12-15",
+      "close": 6978.91015625
     },
-    "latestSma": 7238.687451171875,
+    "latestSma": 7216.803466796875,
     "highWater": 7818.93017578125,
     "highWaterDate": "2026-10-06",
-    "latestDd": -0.1067089843365795,
+    "latestDd": -0.10743413749021191,
     "regime": "tier2",
     "entryClose": 6575.31982421875,
     "entryDate": "2026-04-01",
@@ -51,13 +51,13 @@
   },
   "provisional_signal": {
     "latest": {
-      "date": "2026-12-14",
-      "close": 6984.580078125
+      "date": "2026-12-15",
+      "close": 6978.89013671875
     },
-    "latestSma": 7217.086962890625,
+    "latestSma": 7198.721484375,
     "highWater": 7818.93017578125,
     "highWaterDate": "2026-10-06",
-    "latestDd": -0.1067089843365795,
+    "latestDd": -0.10743669788284882,
     "regime": "tier2",
     "entryClose": 6575.31982421875,
     "entryDate": "2026-04-01",
@@ -72,10 +72,10 @@
     "explanation": "2x tier is armed, but lead guard failed; using base cash/1x rule."
   },
   "trade_alert_state": {
-    "last_observed_asof": "2026-12-14",
+    "last_observed_asof": "2026-12-15",
     "last_observed_target_leverage": 0,
     "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-15T03:03:49Z",
+    "last_checked_at_utc": "2026-12-15T15:09:51Z",
     "last_email_sent_on": "2026-12-04",
     "last_transition": {
       "id": "2026-12-04:2->2026-12-04:0",

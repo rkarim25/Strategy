@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-15T03:03:53Z",
+  "generated_at_utc": "2026-12-15T15:09:57Z",
   "window_days": 7,
   "score": 6,
   "label": "Neutral",
-  "explanation": "6/10 is neutral from a 7-day headline keyword scan. Bullish drivers: U.S. Stock Futures Signal Modest Gains Following Semiconductor and Airline Rally: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance UK; Oracle beats on earnings and guidance as cloud revenue jumps 80%. Bearish offsets: Stock Market Today, Dec. 14: IREN Falls Amid Sector-Wide Sell-Off and a $6 Billion Funding Gap; Stellantis stock falls as automaker cuts North American production to reduce inventories, costs.",
+  "explanation": "6/10 is neutral from a 7-day headline keyword scan. Bullish drivers: U.S. Stock Futures Signal Modest Gains Following Semiconductor and Airline Rally: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance UK; S&P 500 Today: What Investors Need to Know as the Stock Market Opens. Bearish offsets: Wall Street selloff deepens as Dow slides below 50,000, Nasdaq drops 3% - Yahoo Finance; World Stocks Drop After Wall Street Ends Lower in a Shaky Day of Trading - U.S. News & World Report.",
   "articles": [
     {
-      "title": "Stock Market Today, Dec. 14: IREN Falls Amid Sector-Wide Sell-Off and a $6 Billion Funding Gap",
-      "source": "Yahoo Finance S&P 500",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-iren-falls-amid-sector-wide-sell-off-and-a-usd6-billion-funding-gap/?.tsrc=rss",
-      "published": "2026-12-14T23:05:43Z",
+      "title": "Wall Street selloff deepens as Dow slides below 50,000, Nasdaq drops 3% - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaDk4OHN0R0dTZUpOSTgtRUpBcUdzT3Bjell4dmxHajUtcnF4eXI1bkVFVmxWOUl6VVd3djJfQkkzQnA0SlRkMi1aaWxINTFqcWkzNXIzZ1VRNFFqYkhWa0ExbnFtUTFzSHhWZDVWUnUyV1RUVVJMUmxDWXdjNWtyMFdfaEp2TnRGblBlZTVaZU9QZ1hjd2tV?oc=5",
+      "published": "2026-12-10T00:40:00Z",
       "tone": "bearish"
     },
     {
@@ -20,6 +20,13 @@
       "tone": "bullish"
     },
     {
+      "title": "S&P 500 Today: What Investors Need to Know as the Stock Market Opens",
+      "source": "Yahoo Finance S&P 500",
+      "url": "https://247wallst.com/investing/2026/12/15/sp-500-today-what-investors-need-to-know-as-the-stock-market-opens/?.tsrc=rss",
+      "published": "2026-12-15T14:36:43Z",
+      "tone": "bullish"
+    },
+    {
       "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
@@ -27,18 +34,11 @@
       "tone": "bullish"
     },
     {
-      "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
-      "published": "2026-12-14T21:18:33Z",
+      "title": "World Stocks Drop After Wall Street Ends Lower in a Shaky Day of Trading - U.S. News & World Report",
+      "source": "U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdFNScmV0NWh5TWhNUF9YVVRpcHVhMmhRckRUamJ5Q2pKRTk0TTJtcDN2TV94TUhwRjdwYjFoWWxSVkZsWUc5MkV0c0ktYnZIU3RQSmhGTUhWbkZBUXVRWHlPcFpyNWFLVHFBSkRoNm8yUUM5alZESmY4UU1hbUZMaUNDV1IzYnVoZGVqbEJUQU5MaTVxMkxVTVJUTmstMEVHY3pyMHlTN1Z6N1BfcS15dUdoZDBjN1E5ZWYyOEFERTU2b3pvbFpZSg?oc=5",
+      "published": "2026-12-15T10:31:40Z",
       "tone": "bearish"
-    },
-    {
-      "title": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher - AP News",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbENlR25LeGY5bHFtazZOWTlBUUJlV2J4X3QwRFNjMzg1LUpEYkx3LWtaTHRkajE2dlNEQkYxLWNQTWpoM29rdDFJMXFsWndUWmVDQk8tamp4dzgtdktDNEx6THpOT2FCdGZtQ1BzeTRKV0U0ZUltTnlNN2hSd3ZvdlRBb3Rhb2NlS2o5aVZoUm1QMTRaTTlNcW1pTmo?oc=5",
-      "published": "2026-12-08T18:29:41Z",
-      "tone": "bullish"
     }
   ],
   "data_source": {
@@ -48,7 +48,7 @@
         "ok": true,
         "status": 200,
         "name": "Yahoo Finance S&P 500",
-        "articles": 19
+        "articles": 18
       },
       {
         "url": "https://feeds.content.dowjones.io/public/rss/mw_marketpulse",
@@ -69,10 +69,10 @@
         "ok": true,
         "status": 200,
         "name": "Google News market query",
-        "articles": 87
+        "articles": 96
       }
     ],
-    "headline_count": 136,
+    "headline_count": 144,
     "method": "RSS headlines from the last 7 days scored with weighted bullish/bearish keyword lists."
   },
   "limitations": [
