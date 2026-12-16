@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-16T09:41:36Z",
+  "generated_at_utc": "2026-12-16T17:43:48Z",
   "data_asof": "2026-12-16",
-  "daily_rows": 9854,
-  "quote_price": 25007.26953125,
+  "daily_rows": 9855,
+  "quote_price": 24823.369140625,
   "quote_timestamp": "2026-12-16",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_yahoo": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGDAXI?period1=0&period2=1797500496&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGDAXI?period1=0&period2=1797529428&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     }
@@ -26,12 +26,12 @@
   "official_signal": {
     "latest": {
       "date": "2026-12-16",
-      "close": 25007.26953125
+      "close": 24823.369140625
     },
-    "latestSma": 25450.005078125,
+    "latestSma": 25411.0865234375,
     "highWater": 26771.880859375,
     "highWaterDate": "2026-11-12",
-    "latestDd": -0.06591286347769121,
+    "latestDd": -0.07278202562550506,
     "regime": "tier2",
     "entryClose": 21961.970703125,
     "entryDate": "2025-04-23",
@@ -48,12 +48,12 @@
   "provisional_signal": {
     "latest": {
       "date": "2026-12-16",
-      "close": 25007.26953125
+      "close": 24823.369140625
     },
-    "latestSma": 25413.55654296875,
+    "latestSma": 25379.064453125,
     "highWater": 26771.880859375,
     "highWaterDate": "2026-11-12",
-    "latestDd": -0.06591286347769121,
+    "latestDd": -0.07278202562550506,
     "regime": "tier2",
     "entryClose": 21961.970703125,
     "entryDate": "2025-04-23",
@@ -71,7 +71,7 @@
     "last_observed_asof": "2026-12-16",
     "last_observed_target_leverage": 0,
     "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-16T09:41:36Z",
+    "last_checked_at_utc": "2026-12-16T17:43:48Z",
     "last_email_sent_on": "2026-12-16",
     "last_transition": {
       "id": "2026-12-14:1->2026-12-16:0",

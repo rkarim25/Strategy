@@ -1,31 +1,10 @@
 {
-  "generated_at_utc": "2026-12-16T09:41:38Z",
+  "generated_at_utc": "2026-12-16T17:43:50Z",
   "window_days": 7,
-  "score": 5,
-  "label": "Neutral",
-  "explanation": "5/10 is neutral from a 7-day headline keyword scan. Bullish drivers: S&P 500 Is 48 Points From a Red Year 2 Months After Record High. Bearish offsets: U.S. stock futures fall as rate hike fears, tech losses batter Wall St - Yahoo Finance; The Dow Plunged 3,000 Points in 4 Days. JPMorgan Warns the Fed Could Make It Worse. Here's What to Do Now..",
+  "score": 7,
+  "label": "Bullish",
+  "explanation": "7/10 is bullish from a 7-day headline keyword scan. Bullish drivers: S&P 500 rises after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates; S&P 500, Nasdaq climb as rebound in chips leads tech higher - Reuters. Bearish offsets: Wall Street selloff deepens as Dow slides below 50,000, Nasdaq drops 3% - Yahoo Finance; LEE Stock Falls 10% Despite Posting Q4 Earnings on Digital Ad Revenues.",
   "articles": [
-    {
-      "title": "U.S. stock futures fall as rate hike fears, tech losses batter Wall St - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQWpLQjRWejNxTFBvUVp4RzBvUzNSdVBBZ0ZqYVBOWmUxUDRYME1zcm8tQ0MxaE5ZdGR0MXlBQmdDQUkzN091MWk5b2JwZnc1VG1MMUl2RHE5TTZMYnhtMjJMdHRqb1ljNGJKaVBHX1FGQy1CN1dlcE5NMFhpb0xWOUxVWUR6RlBvQk1ZNW5rRE5vZnEz?oc=5",
-      "published": "2026-12-16T01:45:00Z",
-      "tone": "bearish"
-    },
-    {
-      "title": "The Dow Plunged 3,000 Points in 4 Days. JPMorgan Warns the Fed Could Make It Worse. Here's What to Do Now.",
-      "source": "Yahoo Finance S&P 500",
-      "url": "https://www.fool.com/investing/2026/12/16/the-dow-plunged-3-000-points-in-4-days-jpmorgan-warns-the-fed-could-make-it-worse-here-s-what-to-do-now/?.tsrc=rss",
-      "published": "2026-12-16T09:23:03Z",
-      "tone": "bearish"
-    },
-    {
-      "title": "World stocks fall after losses in major technology stocks deepen on Wall St",
-      "source": "Yahoo Finance S&P 500",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-losses-major-042800009.html?.tsrc=rss",
-      "published": "2026-12-16T04:28:00Z",
-      "tone": "bearish"
-    },
     {
       "title": "Wall Street selloff deepens as Dow slides below 50,000, Nasdaq drops 3% - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -34,11 +13,32 @@
       "tone": "bearish"
     },
     {
-      "title": "S&P 500 Is 48 Points From a Red Year 2 Months After Record High",
-      "source": "Yahoo Finance S&P 500",
-      "url": "https://beincrypto.com/sp-500-first-red-year-2022/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "published": "2026-12-16T03:30:00Z",
+      "title": "S&P 500 rises after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
+      "published": "2026-12-16T17:09:44Z",
       "tone": "bullish"
+    },
+    {
+      "title": "S&P 500, Nasdaq climb as rebound in chips leads tech higher - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+      "published": "2026-12-16T15:44:33Z",
+      "tone": "bullish"
+    },
+    {
+      "title": "LEE Stock Falls 10% Despite Posting Q4 Earnings on Digital Ad Revenues",
+      "source": "Yahoo Finance S&P 500",
+      "url": "https://finance.yahoo.com/media-advertising/articles/lee-stock-falls-10-despite-154000095.html?.tsrc=rss",
+      "published": "2026-12-16T15:40:00Z",
+      "tone": "bearish"
+    },
+    {
+      "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - AP News",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYktIUm56NkhtckVsbk5fRUZqSHo1d1dXMjZ0dUxSdDMzNkJZNGdqU2xYRjV0dlRWMW5OVS1CcjVwT2E1Z0hyWkdyOHRTNVJQWUJkdGw4WTI5ZFhZbzQ1dDVqU19lazgwSjl6VmljbEFrN0tJUW0zeUtKdDB6aG5lelFoSFNvb0tZWUtQS2szOHZYZw?oc=5",
+      "published": "2026-12-10T21:25:00Z",
+      "tone": "bearish"
     }
   ],
   "data_source": {
@@ -48,7 +48,7 @@
         "ok": true,
         "status": 200,
         "name": "Yahoo Finance S&P 500",
-        "articles": 20
+        "articles": 19
       },
       {
         "url": "https://feeds.content.dowjones.io/public/rss/mw_marketpulse",
@@ -69,10 +69,10 @@
         "ok": true,
         "status": 200,
         "name": "Google News market query",
-        "articles": 90
+        "articles": 88
       }
     ],
-    "headline_count": 140,
+    "headline_count": 137,
     "method": "RSS headlines from the last 7 days scored with weighted bullish/bearish keyword lists."
   },
   "limitations": [
