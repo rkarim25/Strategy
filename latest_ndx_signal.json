@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T02:00:58Z",
+  "generated_at_utc": "2026-12-17T13:55:47Z",
   "data_asof": "2026-12-16",
   "daily_rows": 7547,
   "quote_price": 26252.681640625,
@@ -30,12 +30,12 @@
   "official_signal": {
     "latest": {
       "date": "2026-12-16",
-      "close": 26252.681640625
+      "close": 26252.6796875
     },
-    "latestSma": 26554.1376953125,
+    "latestSma": 26554.13759765625,
     "highWater": 31224.470703125,
     "highWaterDate": "2026-10-06",
-    "latestDd": -0.15922732877590184,
+    "latestDd": -0.15922739132700225,
     "regime": "tier2",
     "entryClose": 28776.80078125,
     "entryDate": "2026-08-03",
@@ -54,7 +54,7 @@
       "date": "2026-12-16",
       "close": 26252.681640625
     },
-    "latestSma": 26510.9587890625,
+    "latestSma": 26510.95869140625,
     "highWater": 31224.470703125,
     "highWaterDate": "2026-10-06",
     "latestDd": -0.15922732877590184,
@@ -75,7 +75,7 @@
     "last_observed_asof": "2026-12-16",
     "last_observed_target_leverage": 0,
     "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-17T02:00:58Z",
+    "last_checked_at_utc": "2026-12-17T13:55:47Z",
     "last_email_sent_on": "2026-12-10",
     "last_transition": {
       "id": "2026-12-09:2->2026-12-10:0",

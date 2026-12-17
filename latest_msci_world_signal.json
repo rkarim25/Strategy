@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-17T02:01:00Z",
-  "data_asof": "2026-12-15",
-  "daily_rows": 4304,
-  "quote_price": 10416.0,
-  "quote_timestamp": "2026-12-15",
+  "generated_at_utc": "2026-12-17T13:55:49Z",
+  "data_asof": "2026-12-17",
+  "daily_rows": 4306,
+  "quote_price": 10570.0,
+  "quote_timestamp": "2026-12-17",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_yahoo": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SWDA.L?period1=0&period2=1797559260&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SWDA.L?period1=0&period2=1797602149&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     }
@@ -25,66 +25,67 @@
   },
   "official_signal": {
     "latest": {
-      "date": "2026-12-15",
-      "close": 10416.0
+      "date": "2026-12-17",
+      "close": 10570.0
     },
-    "latestSma": 10613.95,
+    "latestSma": 10601.85,
     "highWater": 11183.0,
     "highWaterDate": "2026-10-06",
-    "latestDd": -0.06858624698202631,
+    "latestDd": -0.05481534471966376,
     "regime": "tier2",
     "entryClose": 8420.0,
     "entryDate": "2025-03-24",
     "recoveryTarget": 11788.0,
     "aboveSma": false,
-    "recoveryOk": false,
-    "targetLeverage": 0,
-    "activeEntryClose": null,
-    "activeEntryDate": null,
-    "activeEntryLeverage": null,
-    "activeEntryPnl": null,
-    "explanation": "2x tier is armed, but lead guard failed; using base cash/1x rule."
+    "recoveryOk": true,
+    "targetLeverage": 1,
+    "activeEntryClose": 10570.0,
+    "activeEntryDate": "2026-12-17",
+    "activeEntryLeverage": 1,
+    "activeEntryPnl": 0.0,
+    "explanation": "Recovery tier2 armed at 1x max (lead guard passed)."
   },
   "provisional_signal": {
     "latest": {
-      "date": "2026-12-15",
-      "close": 10416.0
+      "date": "2026-12-17",
+      "close": 10570.0
     },
-    "latestSma": 10604.6,
+    "latestSma": 10615.95,
     "highWater": 11183.0,
     "highWaterDate": "2026-10-06",
-    "latestDd": -0.06858624698202631,
+    "latestDd": -0.05481534471966376,
     "regime": "tier2",
     "entryClose": 8420.0,
     "entryDate": "2025-03-24",
     "recoveryTarget": 11788.0,
     "aboveSma": false,
-    "recoveryOk": false,
-    "targetLeverage": 0,
-    "activeEntryClose": null,
-    "activeEntryDate": null,
-    "activeEntryLeverage": null,
-    "activeEntryPnl": null,
-    "explanation": "2x tier is armed, but lead guard failed; using base cash/1x rule."
+    "recoveryOk": true,
+    "targetLeverage": 1,
+    "activeEntryClose": 10570.0,
+    "activeEntryDate": "2026-12-17",
+    "activeEntryLeverage": 1,
+    "activeEntryPnl": 0.0,
+    "explanation": "Recovery tier2 armed at 1x max (lead guard passed)."
   },
   "trade_alert_state": {
-    "last_observed_asof": "2026-12-15",
-    "last_observed_target_leverage": 0,
-    "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-17T02:01:00Z",
-    "last_email_sent_on": "2026-12-16",
+    "last_observed_asof": "2026-12-17",
+    "last_observed_target_leverage": 1,
+    "last_observed_target_label": "1x",
+    "last_checked_at_utc": "2026-12-17T13:55:49Z",
+    "last_email_sent_on": "2026-12-17",
+    "last_email_sent_timezone": "Europe/London",
     "last_transition": {
-      "id": "2026-12-14:1->2026-12-16:0",
-      "detected_at_utc": "2026-12-16T09:22:11Z",
-      "previous_asof": "2026-12-14",
-      "current_asof": "2026-12-16",
-      "old_target_leverage": 1,
-      "new_target_leverage": 0,
-      "old_target_label": "1x",
-      "new_target_label": "cash",
-      "email_sent": false,
+      "id": "2026-12-15:0->2026-12-17:1",
+      "detected_at_utc": "2026-12-17T13:55:49Z",
+      "previous_asof": "2026-12-15",
+      "current_asof": "2026-12-17",
+      "old_target_leverage": 0,
+      "new_target_leverage": 1,
+      "old_target_label": "cash",
+      "new_target_label": "1x",
+      "email_sent": true,
       "email_error": null,
-      "email_skipped_reason": "Signal changed (1x -> cash) but an alert email was already sent today (2026-12-16 UK)."
+      "email_skipped_reason": null
     }
   }
 }
