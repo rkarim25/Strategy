@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-17T18:47:53Z",
+  "generated_at_utc": "2026-12-18T00:00:13Z",
   "data_asof": "2026-12-17",
-  "daily_rows": 7548,
-  "quote_price": 7176.41015625,
+  "daily_rows": 7547,
+  "quote_price": 7196.60009765625,
   "quote_timestamp": "2026-12-17",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
@@ -30,54 +30,53 @@
   "official_signal": {
     "latest": {
       "date": "2026-12-17",
-      "close": 7176.41015625
+      "close": 7196.60009765625
     },
-    "latestSma": 7186.847485351563,
+    "latestSma": 7187.856982421875,
     "highWater": 7818.93017578125,
     "highWaterDate": "2026-10-06",
-    "latestDd": -0.08217492739881782,
+    "latestDd": -0.07959274020026896,
     "regime": "tier2",
     "entryClose": 6575.31982421875,
     "entryDate": "2026-04-01",
     "recoveryTarget": 9205.44775390625,
-    "aboveSma": false,
+    "aboveSma": true,
     "recoveryOk": true,
     "targetLeverage": 2,
     "activeEntryClose": 6575.31982421875,
     "activeEntryDate": "2026-04-01",
     "activeEntryLeverage": 2,
-    "activeEntryPnl": 0.09141613611208155,
+    "activeEntryPnl": 0.09448670027412964,
     "explanation": "2x recovery tier is active and price is inside the 0.75% SMA20 lead guard."
   },
   "provisional_signal": {
     "latest": {
       "date": "2026-12-17",
-      "close": 7176.41015625
+      "close": 7196.60009765625
     },
-    "latestSma": 7186.876489257813,
+    "latestSma": 7188.895483398437,
     "highWater": 7818.93017578125,
     "highWaterDate": "2026-10-06",
-    "latestDd": -0.08217492739881782,
+    "latestDd": -0.07959274020026896,
     "regime": "tier2",
     "entryClose": 6575.31982421875,
     "entryDate": "2026-04-01",
     "recoveryTarget": 9205.44775390625,
-    "aboveSma": false,
+    "aboveSma": true,
     "recoveryOk": true,
     "targetLeverage": 2,
     "activeEntryClose": 6575.31982421875,
     "activeEntryDate": "2026-04-01",
     "activeEntryLeverage": 2,
-    "activeEntryPnl": 0.09141613611208155,
+    "activeEntryPnl": 0.09448670027412964,
     "explanation": "2x recovery tier is active and price is inside the 0.75% SMA20 lead guard."
   },
   "trade_alert_state": {
     "last_observed_asof": "2026-12-17",
     "last_observed_target_leverage": 2,
     "last_observed_target_label": "2x",
-    "last_checked_at_utc": "2026-12-17T18:47:53Z",
+    "last_checked_at_utc": "2026-12-18T00:00:13Z",
     "last_email_sent_on": "2026-12-17",
-    "last_email_sent_timezone": "Europe/London",
     "last_transition": {
       "id": "2026-12-16:0->2026-12-17:2",
       "detected_at_utc": "2026-12-17T18:47:53Z",

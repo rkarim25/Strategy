@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-17T18:47:59Z",
-  "data_asof": "2026-12-17",
-  "daily_rows": 3028,
-  "quote_price": 4764.0,
-  "quote_timestamp": "2026-12-17",
+  "generated_at_utc": "2026-12-18T00:00:19Z",
+  "data_asof": "2026-12-16",
+  "daily_rows": 3027,
+  "quote_price": 4480.0,
+  "quote_timestamp": "2026-12-16",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_yahoo": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/3BAL.L?period1=0&period2=1797619679&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/3BAL.L?period1=0&period2=1797638419&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     }
@@ -25,13 +25,13 @@
   },
   "official_signal": {
     "latest": {
-      "date": "2026-12-17",
-      "close": 4764.0
+      "date": "2026-12-16",
+      "close": 4480.0
     },
-    "latestSma": 5251.125,
+    "latestSma": 5300.1,
     "highWater": 13014.4912109375,
     "highWaterDate": "2015-04-13",
-    "latestDd": -0.6339465044936763,
+    "latestDd": -0.6557683333609718,
     "regime": "sma20",
     "entryClose": null,
     "entryDate": null,
@@ -47,13 +47,13 @@
   },
   "provisional_signal": {
     "latest": {
-      "date": "2026-12-17",
-      "close": 4764.0
+      "date": "2026-12-16",
+      "close": 4480.0
     },
-    "latestSma": 5225.925,
+    "latestSma": 5236.925,
     "highWater": 13014.4912109375,
     "highWaterDate": "2015-04-13",
-    "latestDd": -0.6339465044936763,
+    "latestDd": -0.6557683333609718,
     "regime": "sma20",
     "entryClose": null,
     "entryDate": null,
@@ -68,10 +68,10 @@
     "explanation": "Close is below SMA20; hold cash."
   },
   "trade_alert_state": {
-    "last_observed_asof": "2026-12-17",
+    "last_observed_asof": "2026-12-16",
     "last_observed_target_leverage": 0,
     "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-17T18:47:59Z",
+    "last_checked_at_utc": "2026-12-18T00:00:19Z",
     "last_email_sent_on": "2026-11-19",
     "last_transition": {
       "id": "2026-11-17:1->2026-11-19:0",
