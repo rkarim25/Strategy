@@ -1,15 +1,22 @@
 {
-  "generated_at_utc": "2026-12-18T13:33:01Z",
+  "generated_at_utc": "2026-12-18T18:33:35Z",
   "window_days": 7,
   "score": 10,
   "label": "Bullish",
-  "explanation": "10/10 is bullish from a 7-day headline keyword scan. Bullish drivers: Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher - ABC News - Breaking News, Latest News and Videos; S&P 500 rallies 2% as Nvidia and other AI stocks lead Wall Street higher again - DC News Now.",
+  "explanation": "10/10 is bullish from a 7-day headline keyword scan. Bullish drivers: Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher - ABC News - Breaking News, Latest News and Videos; Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14%.",
   "articles": [
     {
       "title": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher - ABC News - Breaking News, Latest News and Videos",
       "source": "ABC News - Breaking News, Latest News and Videos",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUUhJbTk0R2JGNjdNZjMyLWlhajZkZEREb2otNjg5bmJfQ3Vmd0NfdFhSdkdCazAtdi02SC1OYzVpdUZZWUxuN1g0M1RiNVZPTXlQUlVUWDdLODdVUzdwTkI3TjVwQ1c2RDFKbjV2WGR2N1RQUkgtMVprYV9kNTRNLThwc1ZSeWZEdjZia0s2U1BYM0FXVEZ0eXhackXSAaIBQVVfeXFMT2Z1Zms0d1FkbGdFY3hqREp3UmdieGR6RHlXY0VzaG9pRkxFUWNhYWZRSHV6ay03bm1WenAzel9nZzlDSDVOeEgtbzVBWmYzSFJyYUg3QkNNZzlTbUFGbnFNRGZtQjVxdGZPZnVGYkFWTDM0am9JNDVWZ09IWmtGc3gtcmtIdy1qTmhDZ1huT2FSeUd1eDRINGMzbXVvdmZtU0RR?oc=5",
       "published": "2026-12-18T07:43:33Z",
+      "tone": "bullish"
+    },
+    {
+      "title": "Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14%",
+      "source": "Yahoo Finance S&P 500",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-midday-dec-18-market-rise-makes-santa-rally-seem-possible-blackberry-soars-14/?.tsrc=rss",
+      "published": "2026-12-18T17:51:16Z",
       "tone": "bullish"
     },
     {
@@ -30,14 +37,7 @@
       "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
-      "published": "2026-12-18T00:17:31Z",
-      "tone": "bullish"
-    },
-    {
-      "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys",
-      "source": "Yahoo Finance S&P 500",
-      "url": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-techs-fall.html?.tsrc=rss",
-      "published": "2026-12-18T13:04:25Z",
+      "published": "2026-12-18T11:11:53Z",
       "tone": "bullish"
     }
   ],
@@ -48,7 +48,7 @@
         "ok": true,
         "status": 200,
         "name": "Yahoo Finance S&P 500",
-        "articles": 17
+        "articles": 18
       },
       {
         "url": "https://feeds.content.dowjones.io/public/rss/mw_marketpulse",
@@ -72,7 +72,7 @@
         "articles": 84
       }
     ],
-    "headline_count": 131,
+    "headline_count": 132,
     "method": "RSS headlines from the last 7 days scored with weighted bullish/bearish keyword lists."
   },
   "limitations": [

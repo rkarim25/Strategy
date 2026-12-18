@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-18T13:32:58Z",
+  "generated_at_utc": "2026-12-18T18:33:33Z",
   "data_asof": "2026-12-18",
   "daily_rows": 9857,
-  "quote_price": 25289.869140625,
+  "quote_price": 25464.880859375,
   "quote_timestamp": "2026-12-18",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_yahoo": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGDAXI?period1=0&period2=1797687178&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGDAXI?period1=0&period2=1797705213&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     }
@@ -26,20 +26,20 @@
   "official_signal": {
     "latest": {
       "date": "2026-12-18",
-      "close": 25289.869140625
+      "close": 25464.880859375
     },
-    "latestSma": 25421.0259765625,
+    "latestSma": 25429.7765625,
     "highWater": 26771.880859375,
     "highWaterDate": "2026-11-12",
-    "latestDd": -0.05535702652101959,
+    "latestDd": -0.04881987959177381,
     "regime": "tier2",
     "entryClose": 21961.970703125,
     "entryDate": "2025-04-23",
     "recoveryTarget": 30746.758984375,
-    "aboveSma": false,
+    "aboveSma": true,
     "recoveryOk": true,
     "targetLeverage": 1,
-    "activeEntryClose": 25289.869140625,
+    "activeEntryClose": 25464.880859375,
     "activeEntryDate": "2026-12-18",
     "activeEntryLeverage": 1,
     "activeEntryPnl": 0.0,
@@ -48,20 +48,20 @@
   "provisional_signal": {
     "latest": {
       "date": "2026-12-18",
-      "close": 25289.869140625
+      "close": 25464.880859375
     },
-    "latestSma": 25418.65595703125,
+    "latestSma": 25436.15712890625,
     "highWater": 26771.880859375,
     "highWaterDate": "2026-11-12",
-    "latestDd": -0.05535702652101959,
+    "latestDd": -0.04881987959177381,
     "regime": "tier2",
     "entryClose": 21961.970703125,
     "entryDate": "2025-04-23",
     "recoveryTarget": 30746.758984375,
-    "aboveSma": false,
+    "aboveSma": true,
     "recoveryOk": true,
     "targetLeverage": 1,
-    "activeEntryClose": 25289.869140625,
+    "activeEntryClose": 25464.880859375,
     "activeEntryDate": "2026-12-18",
     "activeEntryLeverage": 1,
     "activeEntryPnl": 0.0,
@@ -71,9 +71,8 @@
     "last_observed_asof": "2026-12-18",
     "last_observed_target_leverage": 1,
     "last_observed_target_label": "1x",
-    "last_checked_at_utc": "2026-12-18T13:32:58Z",
+    "last_checked_at_utc": "2026-12-18T18:33:33Z",
     "last_email_sent_on": "2026-12-18",
-    "last_email_sent_timezone": "Europe/London",
     "last_transition": {
       "id": "2026-12-16:0->2026-12-18:1",
       "detected_at_utc": "2026-12-18T13:32:58Z",
