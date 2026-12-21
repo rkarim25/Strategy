@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-21T16:29:57Z",
+  "generated_at_utc": "2026-12-21T23:12:15Z",
   "data_asof": "2026-12-21",
   "daily_rows": 6603,
-  "quote_price": 3645.60009765625,
+  "quote_price": 3637.39990234375,
   "quote_timestamp": "2026-12-21",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_yahoo_gold": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=0&period2=1797956996&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=0&period2=1797981134&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     },
@@ -31,12 +31,12 @@
   "official_signal": {
     "latest": {
       "date": "2026-12-21",
-      "close": 3645.60009765625
+      "close": 3636.699951171875
     },
-    "latestSma": 3695.685021972656,
+    "latestSma": 3695.2400146484374,
     "highWater": 5318.39990234375,
     "highWaterDate": "2026-01-29",
-    "latestDd": -0.31453065497205634,
+    "latestDd": -0.3162041181654601,
     "regime": "tier3",
     "entryClose": 3770.89990234375,
     "entryDate": "2026-12-03",
@@ -53,12 +53,12 @@
   "provisional_signal": {
     "latest": {
       "date": "2026-12-21",
-      "close": 3645.60009765625
+      "close": 3637.39990234375
     },
-    "latestSma": 3695.3950317382814,
+    "latestSma": 3694.5400146484376,
     "highWater": 5318.39990234375,
     "highWaterDate": "2026-01-29",
-    "latestDd": -0.31453065497205634,
+    "latestDd": -0.31607250881213445,
     "regime": "tier3",
     "entryClose": 3770.89990234375,
     "entryDate": "2026-12-03",
@@ -76,9 +76,8 @@
     "last_observed_asof": "2026-12-21",
     "last_observed_target_leverage": 0,
     "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-21T16:29:57Z",
+    "last_checked_at_utc": "2026-12-21T23:12:15Z",
     "last_email_sent_on": "2026-12-21",
-    "last_email_sent_timezone": "Europe/London",
     "last_transition": {
       "id": "2026-12-18:1->2026-12-21:0",
       "detected_at_utc": "2026-12-21T16:29:57Z",
