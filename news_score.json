@@ -1,17 +1,10 @@
 {
-  "generated_at_utc": "2026-12-22T14:44:44Z",
+  "generated_at_utc": "2026-12-22T20:38:43Z",
   "window_days": 7,
-  "score": 10,
+  "score": 8,
   "label": "Bullish",
-  "explanation": "10/10 is bullish from a 7-day headline keyword scan. Bullish drivers: What do \"Santa Claus\" rallies signal for U.S. stocks in the year ahead?; The S&P 500 is desperately clinging to 2026 gains after the latest wave of AI fears crushed the bull rally - Business Insider. Bearish offsets: How Low Could Gilead Stock Go If Markets Turn?.",
+  "explanation": "8/10 is bullish from a 7-day headline keyword scan. Bullish drivers: The S&P 500 is desperately clinging to 2026 gains after the latest wave of AI fears crushed the bull rally - Business Insider; Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue? - Yahoo Finance. Bearish offsets: Update: Equities Fall Intraday as Nvidia, Other Chip Makers Drive Tech Sell-Off.",
   "articles": [
-    {
-      "title": "What do \"Santa Claus\" rallies signal for U.S. stocks in the year ahead?",
-      "source": "Yahoo Finance S&P 500",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/santa-claus-rallies-signal-u-131426469.html?.tsrc=rss",
-      "published": "2026-12-22T13:14:26Z",
-      "tone": "bullish"
-    },
     {
       "title": "The S&P 500 is desperately clinging to 2026 gains after the latest wave of AI fears crushed the bull rally - Business Insider",
       "source": "Business Insider",
@@ -27,10 +20,10 @@
       "tone": "bullish"
     },
     {
-      "title": "How Low Could Gilead Stock Go If Markets Turn?",
+      "title": "Update: Equities Fall Intraday as Nvidia, Other Chip Makers Drive Tech Sell-Off",
       "source": "Yahoo Finance S&P 500",
-      "url": "https://www.trefis.com/stock/gild/articles/637463/how-low-could-gilead-stock-go-if-markets-turn/2026-12-22?.tsrc=rss",
-      "published": "2026-12-22T13:50:39Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-nvidia-other-184247992.html?.tsrc=rss",
+      "published": "2026-12-22T18:42:47Z",
       "tone": "bearish"
     },
     {
@@ -38,6 +31,13 @@
       "source": "PrimeXBT",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMElPRnVVakloejhNWFN0dmNucHBfUXBfY1dkLXMtdm5pWmRCa204dlBORVg3dGZhc3p2TW0wRWRQMXlqT1ZvUDNBREZ1M1M4RDNZVU80bGtRTXo5UWZ6RG5WeFp6WDR5elg4bTVIQUFzQ1pUM3ZoY1h5VHQ5VmFnSndvdHgxd3VoRmxrNUllWEpIdVlSbXgwMzVXZGFIUmxLRWltOW5KbjdTdzg?oc=5",
       "published": "2026-12-21T15:02:08Z",
+      "tone": "bullish"
+    },
+    {
+      "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOEhtR0ZSNFVla1Y1RlB6Zkk5cXJVMHBzUDNMNUVfUGhDUTdPZm40YjVicXA0OC12a0xiVzlLRk1VVXZGQkNXRXM2bTNlUVkxdjhkcmlWT2hLQ0tlV3dTNzNhS0pCRFdpZkFjRGRQUW9WTVFRNER0Wi1DUDUxckY3TlRnbHI1ZWtkal9rN0J6TmZnZm0tUlVoU1lhbF94Y2ZBU1AxaXpFeUNfSV9fdS1tVjg0aC1RWC1tRVBxczU3VFlTYU9mRDNKTDdvSXhvTG1hTDlhV3NDQjV1QTNtM0NudFdnOFVnWnJycGJv?oc=5",
+      "published": "2026-12-21T09:23:54Z",
       "tone": "bullish"
     }
   ],
@@ -48,7 +48,7 @@
         "ok": true,
         "status": 200,
         "name": "Yahoo Finance S&P 500",
-        "articles": 17
+        "articles": 19
       },
       {
         "url": "https://feeds.content.dowjones.io/public/rss/mw_marketpulse",
@@ -69,10 +69,10 @@
         "ok": true,
         "status": 200,
         "name": "Google News market query",
-        "articles": 85
+        "articles": 86
       }
     ],
-    "headline_count": 132,
+    "headline_count": 135,
     "method": "RSS headlines from the last 7 days scored with weighted bullish/bearish keyword lists."
   },
   "limitations": [
