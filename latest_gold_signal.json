@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-22T02:28:13Z",
+  "generated_at_utc": "2026-12-22T02:59:40Z",
   "data_asof": "2026-12-22",
   "daily_rows": 6603,
-  "quote_price": 3632.199951171875,
+  "quote_price": 3630.699951171875,
   "quote_timestamp": "2026-12-22",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_yahoo_gold": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=0&period2=1797992893&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=0&period2=1797994780&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     },
@@ -31,12 +31,12 @@
   "official_signal": {
     "latest": {
       "date": "2026-12-22",
-      "close": 3632.199951171875
+      "close": 3630.699951171875
     },
-    "latestSma": 3695.0150146484375,
+    "latestSma": 3694.9400146484377,
     "highWater": 5318.39990234375,
     "highWaterDate": "2026-01-29",
-    "latestDd": -0.3170502373145706,
+    "latestDd": -0.3173322770309407,
     "regime": "tier3",
     "entryClose": 3770.89990234375,
     "entryDate": "2026-12-03",
@@ -53,12 +53,12 @@
   "provisional_signal": {
     "latest": {
       "date": "2026-12-22",
-      "close": 3632.199951171875
+      "close": 3630.699951171875
     },
-    "latestSma": 3694.0550170898437,
+    "latestSma": 3693.9050170898436,
     "highWater": 5318.39990234375,
     "highWaterDate": "2026-01-29",
-    "latestDd": -0.3170502373145706,
+    "latestDd": -0.3173322770309407,
     "regime": "tier3",
     "entryClose": 3770.89990234375,
     "entryDate": "2026-12-03",
@@ -76,7 +76,7 @@
     "last_observed_asof": "2026-12-22",
     "last_observed_target_leverage": 0,
     "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-22T02:28:13Z",
+    "last_checked_at_utc": "2026-12-22T02:59:40Z",
     "last_email_sent_on": "2026-12-21",
     "last_transition": {
       "id": "2026-12-18:1->2026-12-21:0",
