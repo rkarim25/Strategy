@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-22T02:59:41Z",
-  "data_asof": "2026-12-17",
-  "daily_rows": 3028,
-  "quote_price": 4764.0,
-  "quote_timestamp": "2026-12-17",
+  "generated_at_utc": "2026-12-22T14:44:43Z",
+  "data_asof": "2026-12-22",
+  "daily_rows": 3029,
+  "quote_price": 5235.0,
+  "quote_timestamp": "2026-12-22",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_yahoo": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/3BAL.L?period1=0&period2=1797994781&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/3BAL.L?period1=0&period2=1798037083&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     }
@@ -25,13 +25,13 @@
   },
   "official_signal": {
     "latest": {
-      "date": "2026-12-17",
-      "close": 4764.0
+      "date": "2026-12-22",
+      "close": 5235.0
     },
-    "latestSma": 5251.125,
+    "latestSma": 5249.475,
     "highWater": 13014.4912109375,
     "highWaterDate": "2015-04-13",
-    "latestDd": -0.6339465044936763,
+    "latestDd": -0.5977560770412249,
     "regime": "sma20",
     "entryClose": null,
     "entryDate": null,
@@ -47,31 +47,31 @@
   },
   "provisional_signal": {
     "latest": {
-      "date": "2026-12-17",
-      "close": 4764.0
+      "date": "2026-12-22",
+      "close": 5235.0
     },
-    "latestSma": 5225.925,
+    "latestSma": 5231.075,
     "highWater": 13014.4912109375,
     "highWaterDate": "2015-04-13",
-    "latestDd": -0.6339465044936763,
+    "latestDd": -0.5977560770412249,
     "regime": "sma20",
     "entryClose": null,
     "entryDate": null,
     "recoveryTarget": null,
-    "aboveSma": false,
-    "recoveryOk": false,
-    "targetLeverage": 0,
-    "activeEntryClose": null,
-    "activeEntryDate": null,
-    "activeEntryLeverage": null,
-    "activeEntryPnl": null,
-    "explanation": "Close is below SMA20; hold cash."
+    "aboveSma": true,
+    "recoveryOk": true,
+    "targetLeverage": 1,
+    "activeEntryClose": 5235.0,
+    "activeEntryDate": "2026-12-22",
+    "activeEntryLeverage": 1,
+    "activeEntryPnl": 0.0,
+    "explanation": "Close is above SMA20; hold 1x (fully in 3BAL)."
   },
   "trade_alert_state": {
-    "last_observed_asof": "2026-12-17",
+    "last_observed_asof": "2026-12-22",
     "last_observed_target_leverage": 0,
     "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-22T02:59:41Z",
+    "last_checked_at_utc": "2026-12-22T14:44:43Z",
     "last_email_sent_on": "2026-11-19",
     "last_transition": {
       "id": "2026-11-17:1->2026-11-19:0",
