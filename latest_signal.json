@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-23T01:56:32Z",
-  "data_asof": "2026-12-22",
+  "generated_at_utc": "2026-12-23T14:34:58Z",
+  "data_asof": "2026-12-23",
   "daily_rows": 7547,
-  "quote_price": 7318.06982421875,
-  "quote_timestamp": "2026-12-22",
+  "quote_price": 7316.10986328125,
+  "quote_timestamp": "2026-12-23",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_worker": {
@@ -29,13 +29,13 @@
   },
   "official_signal": {
     "latest": {
-      "date": "2026-12-22",
-      "close": 7318.06982421875
+      "date": "2026-12-23",
+      "close": 7316.10986328125
     },
-    "latestSma": 7220.115478515625,
+    "latestSma": 7220.01748046875,
     "highWater": 7818.93017578125,
     "highWaterDate": "2026-10-06",
-    "latestDd": -0.06405740175476826,
+    "latestDd": -0.06430807043877451,
     "regime": "tier2",
     "entryClose": 6575.31982421875,
     "entryDate": "2026-04-01",
@@ -46,18 +46,18 @@
     "activeEntryClose": 6575.31982421875,
     "activeEntryDate": "2026-04-01",
     "activeEntryLeverage": 2,
-    "activeEntryPnl": 0.11296028480078535,
+    "activeEntryPnl": 0.11266220638180391,
     "explanation": "2x recovery tier is active and price is inside the 0.75% SMA20 lead guard."
   },
   "provisional_signal": {
     "latest": {
-      "date": "2026-12-22",
-      "close": 7318.06982421875
+      "date": "2026-12-23",
+      "close": 7316.10986328125
     },
-    "latestSma": 7225.9644775390625,
+    "latestSma": 7225.768481445312,
     "highWater": 7818.93017578125,
     "highWaterDate": "2026-10-06",
-    "latestDd": -0.06405740175476826,
+    "latestDd": -0.06430807043877451,
     "regime": "tier2",
     "entryClose": 6575.31982421875,
     "entryDate": "2026-04-01",
@@ -68,14 +68,14 @@
     "activeEntryClose": 6575.31982421875,
     "activeEntryDate": "2026-04-01",
     "activeEntryLeverage": 2,
-    "activeEntryPnl": 0.11296028480078535,
+    "activeEntryPnl": 0.11266220638180391,
     "explanation": "2x recovery tier is active and price is inside the 0.75% SMA20 lead guard."
   },
   "trade_alert_state": {
-    "last_observed_asof": "2026-12-22",
+    "last_observed_asof": "2026-12-23",
     "last_observed_target_leverage": 2,
     "last_observed_target_label": "2x",
-    "last_checked_at_utc": "2026-12-23T01:56:32Z",
+    "last_checked_at_utc": "2026-12-23T14:34:58Z",
     "last_email_sent_on": "2026-12-17",
     "last_transition": {
       "id": "2026-12-16:0->2026-12-17:2",
