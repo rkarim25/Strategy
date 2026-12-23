@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-22T20:38:41Z",
-  "data_asof": "2026-12-22",
+  "generated_at_utc": "2026-12-23T00:52:14Z",
+  "data_asof": "2026-12-23",
   "daily_rows": 6604,
-  "quote_price": 3609.699951171875,
-  "quote_timestamp": "2026-12-22",
+  "quote_price": 3618.39990234375,
+  "quote_timestamp": "2026-12-23",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_yahoo_gold": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=0&period2=1798058320&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=0&period2=1798073533&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     },
@@ -30,13 +30,13 @@
   },
   "official_signal": {
     "latest": {
-      "date": "2026-12-22",
-      "close": 3609.699951171875
+      "date": "2026-12-23",
+      "close": 3618.39990234375
     },
-    "latestSma": 3693.1150146484374,
+    "latestSma": 3693.550012207031,
     "highWater": 5318.39990234375,
     "highWaterDate": "2026-01-29",
-    "latestDd": -0.3212808330601227,
+    "latestDd": -0.31964501188615624,
     "regime": "tier3",
     "entryClose": 3770.89990234375,
     "entryDate": "2026-12-03",
@@ -52,13 +52,13 @@
   },
   "provisional_signal": {
     "latest": {
-      "date": "2026-12-22",
-      "close": 3609.699951171875
+      "date": "2026-12-23",
+      "close": 3618.39990234375
     },
-    "latestSma": 3695.505017089844,
+    "latestSma": 3696.3750122070314,
     "highWater": 5318.39990234375,
     "highWaterDate": "2026-01-29",
-    "latestDd": -0.3212808330601227,
+    "latestDd": -0.31964501188615624,
     "regime": "tier3",
     "entryClose": 3770.89990234375,
     "entryDate": "2026-12-03",
@@ -73,10 +73,10 @@
     "explanation": "3x tier is armed, but lead guard failed; using base cash/1x rule."
   },
   "trade_alert_state": {
-    "last_observed_asof": "2026-12-22",
+    "last_observed_asof": "2026-12-23",
     "last_observed_target_leverage": 0,
     "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-22T20:38:41Z",
+    "last_checked_at_utc": "2026-12-23T00:52:14Z",
     "last_email_sent_on": "2026-12-21",
     "last_transition": {
       "id": "2026-12-18:1->2026-12-21:0",
