@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-24T02:12:21Z",
-  "data_asof": "2026-12-22",
-  "daily_rows": 3030,
-  "quote_price": 5232.5,
-  "quote_timestamp": "2026-12-22",
+  "generated_at_utc": "2026-12-24T14:34:37Z",
+  "data_asof": "2026-12-24",
+  "daily_rows": 3032,
+  "quote_price": 5485.0,
+  "quote_timestamp": "2026-12-24",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_yahoo": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/3BAL.L?period1=0&period2=1798164740&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/3BAL.L?period1=0&period2=1798209276&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     }
@@ -25,66 +25,66 @@
   },
   "official_signal": {
     "latest": {
-      "date": "2026-12-22",
-      "close": 5232.5
+      "date": "2026-12-24",
+      "close": 5485.0
     },
-    "latestSma": 5274.286547851562,
+    "latestSma": 5315.361547851562,
     "highWater": 13014.4912109375,
     "highWaterDate": "2015-04-13",
-    "latestDd": -0.5979481706051974,
+    "latestDd": -0.5785467206439576,
     "regime": "sma20",
     "entryClose": null,
     "entryDate": null,
     "recoveryTarget": null,
-    "aboveSma": false,
-    "recoveryOk": false,
-    "targetLeverage": 0,
-    "activeEntryClose": null,
-    "activeEntryDate": null,
-    "activeEntryLeverage": null,
-    "activeEntryPnl": null,
-    "explanation": "Close is below SMA20; hold cash."
+    "aboveSma": true,
+    "recoveryOk": true,
+    "targetLeverage": 1,
+    "activeEntryClose": 5392.5,
+    "activeEntryDate": "2026-12-23",
+    "activeEntryLeverage": 1,
+    "activeEntryPnl": 0.01715345387111733,
+    "explanation": "Close is above SMA20; hold 1x (fully in 3BAL)."
   },
   "provisional_signal": {
     "latest": {
-      "date": "2026-12-22",
-      "close": 5232.5
+      "date": "2026-12-24",
+      "close": 5485.0
     },
-    "latestSma": 5271.061547851563,
+    "latestSma": 5333.261547851563,
     "highWater": 13014.4912109375,
     "highWaterDate": "2015-04-13",
-    "latestDd": -0.5979481706051974,
+    "latestDd": -0.5785467206439576,
     "regime": "sma20",
     "entryClose": null,
     "entryDate": null,
     "recoveryTarget": null,
-    "aboveSma": false,
-    "recoveryOk": false,
-    "targetLeverage": 0,
-    "activeEntryClose": null,
-    "activeEntryDate": null,
-    "activeEntryLeverage": null,
-    "activeEntryPnl": null,
-    "explanation": "Close is below SMA20; hold cash."
+    "aboveSma": true,
+    "recoveryOk": true,
+    "targetLeverage": 1,
+    "activeEntryClose": 5392.5,
+    "activeEntryDate": "2026-12-23",
+    "activeEntryLeverage": 1,
+    "activeEntryPnl": 0.01715345387111733,
+    "explanation": "Close is above SMA20; hold 1x (fully in 3BAL)."
   },
   "trade_alert_state": {
-    "last_observed_asof": "2026-12-22",
-    "last_observed_target_leverage": 0,
-    "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-24T02:12:21Z",
+    "last_observed_asof": "2026-12-24",
+    "last_observed_target_leverage": 1,
+    "last_observed_target_label": "1x",
+    "last_checked_at_utc": "2026-12-24T14:34:37Z",
     "last_email_sent_on": "2026-12-24",
     "last_transition": {
-      "id": "2026-12-23:1->2026-12-22:0",
-      "detected_at_utc": "2026-12-24T01:00:08Z",
-      "previous_asof": "2026-12-23",
-      "current_asof": "2026-12-22",
-      "old_target_leverage": 1,
-      "new_target_leverage": 0,
-      "old_target_label": "1x",
-      "new_target_label": "cash",
-      "email_sent": true,
+      "id": "2026-12-22:0->2026-12-24:1",
+      "detected_at_utc": "2026-12-24T14:34:37Z",
+      "previous_asof": "2026-12-22",
+      "current_asof": "2026-12-24",
+      "old_target_leverage": 0,
+      "new_target_leverage": 1,
+      "old_target_label": "cash",
+      "new_target_label": "1x",
+      "email_sent": false,
       "email_error": null,
-      "email_skipped_reason": null
+      "email_skipped_reason": "Signal changed (cash -> 1x) but an alert email was already sent today (2026-12-24 UK)."
     }
   }
 }
