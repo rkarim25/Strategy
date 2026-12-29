@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-28T17:26:22Z",
+  "generated_at_utc": "2026-12-29T03:18:26Z",
   "window_days": 7,
-  "score": 6,
-  "label": "Neutral",
-  "explanation": "6/10 is neutral from a 7-day headline keyword scan. Bullish drivers: Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla\u2019s 743% Rally in 2020, Says Market Commentator: Here\u2019s What\u2019s Driving It - Yahoo Finance; U.S. Stocks Rise as AI Optimism Returns - WSJ. Bearish offsets: Wall St drops on China bill jitters, Cuba strikes; chipmakers fall - Reuters; Update: US Equity Indexes Fall as Big Tech Heads Lower After Trump Clears Path for Chip Controls.",
+  "score": 7,
+  "label": "Bullish",
+  "explanation": "7/10 is bullish from a 7-day headline keyword scan. Bullish drivers: Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla\u2019s 743% Rally in 2020, Says Market Commentator: Here\u2019s What\u2019s Driving It - Yahoo Finance; U.S. Stocks Rise as AI Optimism Returns - WSJ. Bearish offsets: The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates.",
   "articles": [
     {
       "title": "Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla\u2019s 743% Rally in 2020, Says Market Commentator: Here\u2019s What\u2019s Driving It - Yahoo Finance",
@@ -23,21 +23,21 @@
       "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-      "published": "2026-12-28T16:16:31Z",
+      "published": "2026-12-28T17:31:11Z",
       "tone": "bullish"
     },
     {
-      "title": "Wall St drops on China bill jitters, Cuba strikes; chipmakers fall - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
-      "published": "2026-12-28T15:34:40Z",
-      "tone": "bearish"
+      "title": "Wall Street extends rally as AI, tech stocks swing - The Arkansas Democrat-Gazette",
+      "source": "The Arkansas Democrat-Gazette",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORG4wRUI2bzQxT0hQbklfbFJES184cVJ3VkNEb244RDU2NmdvcmgtRWNhRUI2OFk3RTJhNEhoZEJYSTN4OXNqcVZ0QkhiSmdodkt0MHhCRW1obXNObjRLRkxNZEZVS2hfUFp4V3lNVFRYRlZlY2lNb3BMQVRmcnhiSlJ4MFhYd2t6T1JBVU4wZ3Y0bE1HQU1FaFlmZWdCU1E?oc=5",
+      "published": "2026-12-22T08:13:00Z",
+      "tone": "bullish"
     },
     {
-      "title": "Update: US Equity Indexes Fall as Big Tech Heads Lower After Trump Clears Path for Chip Controls",
-      "source": "Yahoo Finance S&P 500",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-big-170706930.html?.tsrc=rss",
-      "published": "2026-12-28T17:07:06Z",
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "published": "2026-12-28T14:33:25Z",
       "tone": "bearish"
     }
   ],
@@ -48,7 +48,7 @@
         "ok": true,
         "status": 200,
         "name": "Yahoo Finance S&P 500",
-        "articles": 18
+        "articles": 20
       },
       {
         "url": "https://feeds.content.dowjones.io/public/rss/mw_marketpulse",
@@ -72,7 +72,7 @@
         "articles": 90
       }
     ],
-    "headline_count": 137,
+    "headline_count": 139,
     "method": "RSS headlines from the last 7 days scored with weighted bullish/bearish keyword lists."
   },
   "limitations": [
