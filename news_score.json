@@ -1,15 +1,22 @@
 {
-  "generated_at_utc": "2026-12-29T04:06:45Z",
+  "generated_at_utc": "2026-12-29T15:33:36Z",
   "window_days": 7,
-  "score": 6,
-  "label": "Neutral",
-  "explanation": "6/10 is neutral from a 7-day headline keyword scan. Bullish drivers: Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla\u2019s 743% Rally in 2020, Says Market Commentator: Here\u2019s What\u2019s Driving It - Yahoo Finance; U.S. Stocks Rise as AI Optimism Returns - WSJ. Bearish offsets: The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates; Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows - 24/7 Wall St..",
+  "score": 7,
+  "label": "Bullish",
+  "explanation": "7/10 is bullish from a 7-day headline keyword scan. Bullish drivers: IonQ to Join S&P MidCap 400 Index; Xerox Up on Cyberattack Concerns | Stock Movers; Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Spokesman-Review.",
   "articles": [
     {
-      "title": "Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla\u2019s 743% Rally in 2020, Says Market Commentator: Here\u2019s What\u2019s Driving It - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRXNtRTZRUl9VdElYbkM4RnRtdFUtSkRzTVdSYW5vejg2V0NfVk5nNlJfOWc5OEozRFZjTUZRMzNjWXZ0QWFKM09DcDQ2dmdYVzlRbjd1bVFaTEJxSHJyRmxqTG1mQkNBMVZINWx0RWk1WU1sQ0dTRFFpYklVd3dseGQ4bDNqTktyS3d1WjhTeC1YRWwweUo4?oc=5",
-      "published": "2026-12-23T04:42:00Z",
+      "title": "IonQ to Join S&P MidCap 400 Index; Xerox Up on Cyberattack Concerns | Stock Movers",
+      "source": "Yahoo Finance S&P 500",
+      "url": "https://finance.yahoo.com/video/ionq-join-p-midcap-400-143014607.html?.tsrc=rss",
+      "published": "2026-12-29T14:30:14Z",
+      "tone": "bullish"
+    },
+    {
+      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Spokesman-Review",
+      "source": "The Spokesman-Review",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdTVqZjJKck44Vkg2bjRyN3Qwdl8wMGJDRTJhTXM1d1RMMnRUdVltXy1VemxwUWxQalEyVndaWjh2V05xTDc0YzRsRmVFQmd1ajRMQ0QzV192RVZBYlM5Wno2a3dlUHA0UFJRNWxkZVFPMGRiRE5YakY2SDVSUEJxOUNQcVdDQVZpVnM0MUprLWFlNFNCdmV6Sk1FWG0wQQ?oc=5",
+      "published": "2026-12-24T10:42:00Z",
       "tone": "bullish"
     },
     {
@@ -20,25 +27,18 @@
       "tone": "bullish"
     },
     {
+      "title": "Dell Stock Has Surged Nearly 180% in 2026. Can the Rally Continue Through 2027?",
+      "source": "Yahoo Finance S&P 500",
+      "url": "https://247wallst.com/investing/2026/12/29/dell-stock-has-surged-nearly-180-in-2026-can-the-rally-continue-through-2027/?.tsrc=rss",
+      "published": "2026-12-29T14:04:20Z",
+      "tone": "bullish"
+    },
+    {
       "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
       "published": "2026-12-28T17:31:11Z",
       "tone": "bullish"
-    },
-    {
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-      "published": "2026-12-28T14:33:25Z",
-      "tone": "bearish"
-    },
-    {
-      "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows - 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFQzdHFJOXV0TXlId2d2ZmcwLTB1dHFmYnNSTnN4QjZxa3ZCOHFsR3dDM3l4WnFEZFZFSmxTUnhNV2xzZjJJWXVvZlhraER6cmV6ODQwZUV5R09HVUVHVTRrRXRkT2lxa0dIM0hGZjQxQUZCQ2VTLWc5cFZUMERiR0ttZDVhVDdkNFh3empGcWhoRERqZ0pvNEMzdkNiaEVMRFFRVlpVVVZMTDZN?oc=5",
-      "published": "2026-12-25T18:32:00Z",
-      "tone": "bearish"
     }
   ],
   "data_source": {
@@ -48,7 +48,7 @@
         "ok": true,
         "status": 200,
         "name": "Yahoo Finance S&P 500",
-        "articles": 20
+        "articles": 19
       },
       {
         "url": "https://feeds.content.dowjones.io/public/rss/mw_marketpulse",
@@ -69,10 +69,10 @@
         "ok": true,
         "status": 200,
         "name": "Google News market query",
-        "articles": 91
+        "articles": 86
       }
     ],
-    "headline_count": 140,
+    "headline_count": 134,
     "method": "RSS headlines from the last 7 days scored with weighted bullish/bearish keyword lists."
   },
   "limitations": [
