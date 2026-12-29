@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-29T03:18:26Z",
+  "generated_at_utc": "2026-12-29T04:06:45Z",
   "window_days": 7,
-  "score": 7,
-  "label": "Bullish",
-  "explanation": "7/10 is bullish from a 7-day headline keyword scan. Bullish drivers: Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla\u2019s 743% Rally in 2020, Says Market Commentator: Here\u2019s What\u2019s Driving It - Yahoo Finance; U.S. Stocks Rise as AI Optimism Returns - WSJ. Bearish offsets: The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates.",
+  "score": 6,
+  "label": "Neutral",
+  "explanation": "6/10 is neutral from a 7-day headline keyword scan. Bullish drivers: Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla\u2019s 743% Rally in 2020, Says Market Commentator: Here\u2019s What\u2019s Driving It - Yahoo Finance; U.S. Stocks Rise as AI Optimism Returns - WSJ. Bearish offsets: The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates; Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows - 24/7 Wall St..",
   "articles": [
     {
       "title": "Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla\u2019s 743% Rally in 2020, Says Market Commentator: Here\u2019s What\u2019s Driving It - Yahoo Finance",
@@ -27,17 +27,17 @@
       "tone": "bullish"
     },
     {
-      "title": "Wall Street extends rally as AI, tech stocks swing - The Arkansas Democrat-Gazette",
-      "source": "The Arkansas Democrat-Gazette",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORG4wRUI2bzQxT0hQbklfbFJES184cVJ3VkNEb244RDU2NmdvcmgtRWNhRUI2OFk3RTJhNEhoZEJYSTN4OXNqcVZ0QkhiSmdodkt0MHhCRW1obXNObjRLRkxNZEZVS2hfUFp4V3lNVFRYRlZlY2lNb3BMQVRmcnhiSlJ4MFhYd2t6T1JBVU4wZ3Y0bE1HQU1FaFlmZWdCU1E?oc=5",
-      "published": "2026-12-22T08:13:00Z",
-      "tone": "bullish"
-    },
-    {
       "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
       "published": "2026-12-28T14:33:25Z",
+      "tone": "bearish"
+    },
+    {
+      "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFQzdHFJOXV0TXlId2d2ZmcwLTB1dHFmYnNSTnN4QjZxa3ZCOHFsR3dDM3l4WnFEZFZFSmxTUnhNV2xzZjJJWXVvZlhraER6cmV6ODQwZUV5R09HVUVHVTRrRXRkT2lxa0dIM0hGZjQxQUZCQ2VTLWc5cFZUMERiR0ttZDVhVDdkNFh3empGcWhoRERqZ0pvNEMzdkNiaEVMRFFRVlpVVVZMTDZN?oc=5",
+      "published": "2026-12-25T18:32:00Z",
       "tone": "bearish"
     }
   ],
@@ -69,10 +69,10 @@
         "ok": true,
         "status": 200,
         "name": "Google News market query",
-        "articles": 90
+        "articles": 91
       }
     ],
-    "headline_count": 139,
+    "headline_count": 140,
     "method": "RSS headlines from the last 7 days scored with weighted bullish/bearish keyword lists."
   },
   "limitations": [
