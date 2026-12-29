@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-29T15:33:36Z",
+  "generated_at_utc": "2026-12-29T21:58:48Z",
   "window_days": 7,
   "score": 7,
   "label": "Bullish",
-  "explanation": "7/10 is bullish from a 7-day headline keyword scan. Bullish drivers: IonQ to Join S&P MidCap 400 Index; Xerox Up on Cyberattack Concerns | Stock Movers; Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Spokesman-Review.",
+  "explanation": "7/10 is bullish from a 7-day headline keyword scan. Bullish drivers: Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Spokesman-Review; Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla\u2019s 743% Rally in 2020, Says Market Commentator: Here\u2019s What\u2019s Driving It - Yahoo Finance. Bearish offsets: How Deep Could Microsoft Stock's Next Fall Go?; A Stagflation Warning Just Hit the Stock Market. 1 Stock Better Built to Handle It, and 1 to Avoid Adding To.",
   "articles": [
     {
-      "title": "IonQ to Join S&P MidCap 400 Index; Xerox Up on Cyberattack Concerns | Stock Movers",
+      "title": "How Deep Could Microsoft Stock's Next Fall Go?",
       "source": "Yahoo Finance S&P 500",
-      "url": "https://finance.yahoo.com/video/ionq-join-p-midcap-400-143014607.html?.tsrc=rss",
-      "published": "2026-12-29T14:30:14Z",
-      "tone": "bullish"
+      "url": "https://www.trefis.com/stock/msft/articles/639697/how-deep-could-microsoft-stock-s-next-fall-go/2026-12-29?.tsrc=rss",
+      "published": "2026-12-29T19:11:04Z",
+      "tone": "bearish"
     },
     {
       "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Spokesman-Review",
@@ -20,24 +20,24 @@
       "tone": "bullish"
     },
     {
+      "title": "A Stagflation Warning Just Hit the Stock Market. 1 Stock Better Built to Handle It, and 1 to Avoid Adding To",
+      "source": "Yahoo Finance S&P 500",
+      "url": "https://www.fool.com/investing/2026/12/29/a-stagflation-warning-just-hit-the-stock-market-1-stock-better-built-to-handle-it-and-1-to-avoid-adding-to/?.tsrc=rss",
+      "published": "2026-12-29T18:55:00Z",
+      "tone": "bearish"
+    },
+    {
+      "title": "Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla\u2019s 743% Rally in 2020, Says Market Commentator: Here\u2019s What\u2019s Driving It - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRXNtRTZRUl9VdElYbkM4RnRtdFUtSkRzTVdSYW5vejg2V0NfVk5nNlJfOWc5OEozRFZjTUZRMzNjWXZ0QWFKM09DcDQ2dmdYVzlRbjd1bVFaTEJxSHJyRmxqTG1mQkNBMVZINWx0RWk1WU1sQ0dTRFFpYklVd3dseGQ4bDNqTktyS3d1WjhTeC1YRWwweUo4?oc=5",
+      "published": "2026-12-23T05:48:09Z",
+      "tone": "bullish"
+    },
+    {
       "title": "U.S. Stocks Rise as AI Optimism Returns - WSJ",
       "source": "WSJ",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObE9EQWdFZzRRV0lpd01qdEFPY0RTZDYxQ3pYSTJRRXVhak9Qbl94Mzh2OEw1a0oxbUV2QW43Wkszc1ZlcWtwcG9YWDRiZ0hEcDVJV2tMMFhxaEhQdzlXVXlrSGk2Z19fem1mLS1rZi1ZVGZiUWdmQW5MZUVOZlVyMVRiVUxIZ2luQlE?oc=5",
       "published": "2026-12-23T22:45:52Z",
-      "tone": "bullish"
-    },
-    {
-      "title": "Dell Stock Has Surged Nearly 180% in 2026. Can the Rally Continue Through 2027?",
-      "source": "Yahoo Finance S&P 500",
-      "url": "https://247wallst.com/investing/2026/12/29/dell-stock-has-surged-nearly-180-in-2026-can-the-rally-continue-through-2027/?.tsrc=rss",
-      "published": "2026-12-29T14:04:20Z",
-      "tone": "bullish"
-    },
-    {
-      "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-      "published": "2026-12-28T17:31:11Z",
       "tone": "bullish"
     }
   ],
@@ -62,17 +62,17 @@
         "ok": true,
         "status": 200,
         "name": "CNBC Markets",
-        "articles": 29
+        "articles": 30
       },
       {
         "url": "https://news.google.com/rss/search?q=%28S%26P%20500%20OR%20stock%20market%20OR%20Wall%20Street%29%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
         "ok": true,
         "status": 200,
         "name": "Google News market query",
-        "articles": 86
+        "articles": 89
       }
     ],
-    "headline_count": 134,
+    "headline_count": 138,
     "method": "RSS headlines from the last 7 days scored with weighted bullish/bearish keyword lists."
   },
   "limitations": [
