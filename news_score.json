@@ -1,30 +1,16 @@
 {
-  "generated_at_utc": "2026-12-29T21:58:48Z",
+  "generated_at_utc": "2026-12-30T01:43:38Z",
   "window_days": 7,
   "score": 7,
   "label": "Bullish",
-  "explanation": "7/10 is bullish from a 7-day headline keyword scan. Bullish drivers: Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Spokesman-Review; Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla\u2019s 743% Rally in 2020, Says Market Commentator: Here\u2019s What\u2019s Driving It - Yahoo Finance. Bearish offsets: How Deep Could Microsoft Stock's Next Fall Go?; A Stagflation Warning Just Hit the Stock Market. 1 Stock Better Built to Handle It, and 1 to Avoid Adding To.",
+  "explanation": "7/10 is bullish from a 7-day headline keyword scan. Bullish drivers: Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates; Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla\u2019s 743% Rally in 2020, Says Market Commentator: Here\u2019s What\u2019s Driving It - Yahoo Finance. Bearish offsets: Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise; The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates.",
   "articles": [
     {
-      "title": "How Deep Could Microsoft Stock's Next Fall Go?",
-      "source": "Yahoo Finance S&P 500",
-      "url": "https://www.trefis.com/stock/msft/articles/639697/how-deep-could-microsoft-stock-s-next-fall-go/2026-12-29?.tsrc=rss",
-      "published": "2026-12-29T19:11:04Z",
-      "tone": "bearish"
-    },
-    {
-      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - The Spokesman-Review",
-      "source": "The Spokesman-Review",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdTVqZjJKck44Vkg2bjRyN3Qwdl8wMGJDRTJhTXM1d1RMMnRUdVltXy1VemxwUWxQalEyVndaWjh2V05xTDc0YzRsRmVFQmd1ajRMQ0QzV192RVZBYlM5Wno2a3dlUHA0UFJRNWxkZVFPMGRiRE5YakY2SDVSUEJxOUNQcVdDQVZpVnM0MUprLWFlNFNCdmV6Sk1FWG0wQQ?oc=5",
-      "published": "2026-12-24T10:42:00Z",
+      "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+      "published": "2026-12-30T00:24:26Z",
       "tone": "bullish"
-    },
-    {
-      "title": "A Stagflation Warning Just Hit the Stock Market. 1 Stock Better Built to Handle It, and 1 to Avoid Adding To",
-      "source": "Yahoo Finance S&P 500",
-      "url": "https://www.fool.com/investing/2026/12/29/a-stagflation-warning-just-hit-the-stock-market-1-stock-better-built-to-handle-it-and-1-to-avoid-adding-to/?.tsrc=rss",
-      "published": "2026-12-29T18:55:00Z",
-      "tone": "bearish"
     },
     {
       "title": "Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla\u2019s 743% Rally in 2020, Says Market Commentator: Here\u2019s What\u2019s Driving It - Yahoo Finance",
@@ -39,6 +25,20 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObE9EQWdFZzRRV0lpd01qdEFPY0RTZDYxQ3pYSTJRRXVhak9Qbl94Mzh2OEw1a0oxbUV2QW43Wkszc1ZlcWtwcG9YWDRiZ0hEcDVJV2tMMFhxaEhQdzlXVXlrSGk2Z19fem1mLS1rZi1ZVGZiUWdmQW5MZUVOZlVyMVRiVUxIZ2luQlE?oc=5",
       "published": "2026-12-23T22:45:52Z",
       "tone": "bullish"
+    },
+    {
+      "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
+      "source": "Yahoo Finance S&P 500",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/?.tsrc=rss",
+      "published": "2026-12-29T23:40:08Z",
+      "tone": "bearish"
+    },
+    {
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "published": "2026-12-28T14:33:25Z",
+      "tone": "bearish"
     }
   ],
   "data_source": {
@@ -48,7 +48,7 @@
         "ok": true,
         "status": 200,
         "name": "Yahoo Finance S&P 500",
-        "articles": 19
+        "articles": 20
       },
       {
         "url": "https://feeds.content.dowjones.io/public/rss/mw_marketpulse",
@@ -72,7 +72,7 @@
         "articles": 89
       }
     ],
-    "headline_count": 138,
+    "headline_count": 139,
     "method": "RSS headlines from the last 7 days scored with weighted bullish/bearish keyword lists."
   },
   "limitations": [
