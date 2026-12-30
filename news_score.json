@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-30T14:50:08Z",
+  "generated_at_utc": "2026-12-30T20:59:47Z",
   "window_days": 7,
-  "score": 7,
-  "label": "Bullish",
-  "explanation": "7/10 is bullish from a 7-day headline keyword scan. Bullish drivers: Stocks seesaw as traders brace for Fed minutes: Live updates; U.S. Stocks Rise as AI Optimism Returns - WSJ. Bearish offsets: Trump's Cuba strikes raise stakes for Rubio in 2028; Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows - 24/7 Wall St..",
+  "score": 6,
+  "label": "Neutral",
+  "explanation": "6/10 is neutral from a 7-day headline keyword scan. Bullish drivers: 2 AI Stocks Crushing the S&P 500 in 2026 With Massive Upside Ahead; U.S. Stocks Rise as AI Optimism Returns - WSJ. Bearish offsets: Trump's Cuba strikes raise stakes for Rubio in 2028; Equities Fall Intraday as Markets Await Fed Minutes.",
   "articles": [
     {
-      "title": "Stocks seesaw as traders brace for Fed minutes: Live updates",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-      "published": "2026-12-30T14:40:52Z",
+      "title": "2 AI Stocks Crushing the S&P 500 in 2026 With Massive Upside Ahead",
+      "source": "Yahoo Finance S&P 500",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/2-ai-stocks-crushing-p-190000803.html?.tsrc=rss",
+      "published": "2026-12-30T19:00:00Z",
       "tone": "bullish"
     },
     {
@@ -27,17 +27,17 @@
       "tone": "bearish"
     },
     {
+      "title": "Equities Fall Intraday as Markets Await Fed Minutes",
+      "source": "Yahoo Finance S&P 500",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-markets-await-182522336.html?.tsrc=rss",
+      "published": "2026-12-30T18:25:22Z",
+      "tone": "bearish"
+    },
+    {
       "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows - 24/7 Wall St.",
       "source": "24/7 Wall St.",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFQzdHFJOXV0TXlId2d2ZmcwLTB1dHFmYnNSTnN4QjZxa3ZCOHFsR3dDM3l4WnFEZFZFSmxTUnhNV2xzZjJJWXVvZlhraER6cmV6ODQwZUV5R09HVUVHVTRrRXRkT2lxa0dIM0hGZjQxQUZCQ2VTLWc5cFZUMERiR0ttZDVhVDdkNFh3empGcWhoRERqZ0pvNEMzdkNiaEVMRFFRVlpVVVZMTDZN?oc=5",
       "published": "2026-12-25T18:32:00Z",
-      "tone": "bearish"
-    },
-    {
-      "title": "S&P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWkxhOFdjOC1LNGM1cEZoNHFSMGtRZ0hlX3JnYUNLNVFHX1BUR2JhazJZNG1XSTZjTDhPdk9FOU1SQkpOQ3BYdXVBcHVmRWl2aTBOTlRHWkhMUngxbmotazlXTFNLMklydFhvWlNtQXcyQVQyaHRSWnZwd1VUWDI2QnQ5VFpTN2g0QUFkVA?oc=5",
-      "published": "2026-12-25T08:00:00Z",
       "tone": "bearish"
     }
   ],
@@ -48,7 +48,7 @@
         "ok": true,
         "status": 200,
         "name": "Yahoo Finance S&P 500",
-        "articles": 18
+        "articles": 20
       },
       {
         "url": "https://feeds.content.dowjones.io/public/rss/mw_marketpulse",
@@ -69,10 +69,10 @@
         "ok": true,
         "status": 200,
         "name": "Google News market query",
-        "articles": 87
+        "articles": 84
       }
     ],
-    "headline_count": 135,
+    "headline_count": 134,
     "method": "RSS headlines from the last 7 days scored with weighted bullish/bearish keyword lists."
   },
   "limitations": [

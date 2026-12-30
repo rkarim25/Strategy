@@ -1,20 +1,20 @@
 {
-  "generated_at_utc": "2026-12-30T14:50:05Z",
+  "generated_at_utc": "2026-12-30T20:59:45Z",
   "data_asof": "2026-12-30",
   "daily_rows": 6609,
-  "quote_price": 3560.300048828125,
-  "quote_timestamp": "2026-12-30",
-  "quote_source": "Yahoo Finance chart endpoint",
+  "quote_price": null,
+  "quote_timestamp": null,
+  "quote_source": null,
   "sources": {
     "daily_yahoo_gold": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=0&period2=1798728605&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=0&period2=1798750785&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     },
     "quote_worker_gold": {
       "url": "https://spx-quote-proxy.rkarim88.workers.dev/?mode=quote&symbol=gold",
-      "ok": true,
-      "status": 200
+      "ok": false,
+      "error": "HTTP Error 500: Internal Server Error"
     }
   },
   "strategy": {
@@ -31,12 +31,12 @@
   "official_signal": {
     "latest": {
       "date": "2026-12-30",
-      "close": 3559.10009765625
+      "close": 3532.39990234375
     },
-    "latestSma": 3691.0400268554686,
+    "latestSma": 3689.7050170898438,
     "highWater": 5318.39990234375,
     "highWaterDate": "2026-01-29",
-    "latestDd": -0.33079494528273423,
+    "latestDd": -0.33581528895804413,
     "regime": "tier3",
     "entryClose": 3770.89990234375,
     "entryDate": "2026-12-03",
@@ -50,33 +50,12 @@
     "activeEntryPnl": null,
     "explanation": "3x tier is armed, but lead guard failed; using base cash/1x rule."
   },
-  "provisional_signal": {
-    "latest": {
-      "date": "2026-12-30",
-      "close": 3560.300048828125
-    },
-    "latestSma": 3685.080029296875,
-    "highWater": 5318.39990234375,
-    "highWaterDate": "2026-01-29",
-    "latestDd": -0.33056932269061845,
-    "regime": "tier3",
-    "entryClose": 3770.89990234375,
-    "entryDate": "2026-12-03",
-    "recoveryTarget": 4336.534887695312,
-    "aboveSma": false,
-    "recoveryOk": false,
-    "targetLeverage": 0,
-    "activeEntryClose": null,
-    "activeEntryDate": null,
-    "activeEntryLeverage": null,
-    "activeEntryPnl": null,
-    "explanation": "3x tier is armed, but lead guard failed; using base cash/1x rule."
-  },
+  "provisional_signal": null,
   "trade_alert_state": {
     "last_observed_asof": "2026-12-30",
     "last_observed_target_leverage": 0,
     "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-30T14:50:05Z",
+    "last_checked_at_utc": "2026-12-30T20:59:45Z",
     "last_email_sent_on": "2026-12-21",
     "last_transition": {
       "id": "2026-12-18:1->2026-12-21:0",
