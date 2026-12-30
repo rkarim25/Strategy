@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-30T01:43:36Z",
+  "generated_at_utc": "2026-12-30T02:24:00Z",
   "data_asof": "2026-12-30",
-  "daily_rows": 6608,
-  "quote_price": 3558.39990234375,
+  "daily_rows": 6609,
+  "quote_price": 3558.199951171875,
   "quote_timestamp": "2026-12-30",
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_yahoo_gold": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=0&period2=1798681415&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=0&period2=1798683840&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     },
@@ -31,12 +31,12 @@
   "official_signal": {
     "latest": {
       "date": "2026-12-30",
-      "close": 3558.39990234375
+      "close": 3558.199951171875
     },
-    "latestSma": 3694.1800170898437,
+    "latestSma": 3690.99501953125,
     "highWater": 5318.39990234375,
     "highWaterDate": "2026-01-29",
-    "latestDd": -0.3309266005409617,
+    "latestDd": -0.33096419665549737,
     "regime": "tier3",
     "entryClose": 3770.89990234375,
     "entryDate": "2026-12-03",
@@ -53,12 +53,12 @@
   "provisional_signal": {
     "latest": {
       "date": "2026-12-30",
-      "close": 3558.39990234375
+      "close": 3558.199951171875
     },
-    "latestSma": 3690.7150146484373,
+    "latestSma": 3684.9300170898437,
     "highWater": 5318.39990234375,
     "highWaterDate": "2026-01-29",
-    "latestDd": -0.3309266005409617,
+    "latestDd": -0.33096419665549737,
     "regime": "tier3",
     "entryClose": 3770.89990234375,
     "entryDate": "2026-12-03",
@@ -76,7 +76,7 @@
     "last_observed_asof": "2026-12-30",
     "last_observed_target_leverage": 0,
     "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-30T01:43:36Z",
+    "last_checked_at_utc": "2026-12-30T02:24:00Z",
     "last_email_sent_on": "2026-12-21",
     "last_transition": {
       "id": "2026-12-18:1->2026-12-21:0",
