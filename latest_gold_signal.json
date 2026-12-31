@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-31T01:26:16Z",
+  "generated_at_utc": "2026-12-31T02:07:28Z",
   "data_asof": "2026-12-31",
-  "daily_rows": 6609,
+  "daily_rows": 6610,
   "quote_price": null,
   "quote_timestamp": null,
   "quote_source": null,
   "sources": {
     "daily_yahoo_gold": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=0&period2=1798766775&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=0&period2=1798769247&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     },
@@ -33,7 +33,7 @@
       "date": "2026-12-31",
       "close": 3521.60009765625
     },
-    "latestSma": 3689.1650268554686,
+    "latestSma": 3681.8700317382813,
     "highWater": 5318.39990234375,
     "highWaterDate": "2026-01-29",
     "latestDd": -0.3378459381919877,
@@ -55,7 +55,7 @@
     "last_observed_asof": "2026-12-31",
     "last_observed_target_leverage": 0,
     "last_observed_target_label": "cash",
-    "last_checked_at_utc": "2026-12-31T01:26:16Z",
+    "last_checked_at_utc": "2026-12-31T02:07:28Z",
     "last_email_sent_on": "2026-12-21",
     "last_transition": {
       "id": "2026-12-18:1->2026-12-21:0",
