@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T02:24:23Z",
+  "generated_at_utc": "2027-01-01T15:30:31Z",
   "data_asof": "2026-12-31",
   "daily_rows": 7547,
   "quote_price": 27264.361328125,
@@ -30,12 +30,12 @@
   "official_signal": {
     "latest": {
       "date": "2026-12-31",
-      "close": 27264.361328125
+      "close": 27264.359375
     },
-    "latestSma": 27087.89296875,
+    "latestSma": 27087.89287109375,
     "highWater": 31224.470703125,
     "highWaterDate": "2026-10-06",
-    "latestDd": -0.12682710982203027,
+    "latestDd": -0.12682717237313057,
     "regime": "tier2",
     "entryClose": 28776.80078125,
     "entryDate": "2026-08-03",
@@ -46,7 +46,7 @@
     "activeEntryClose": 28776.80078125,
     "activeEntryDate": "2026-08-03",
     "activeEntryLeverage": 2,
-    "activeEntryPnl": -0.05255759542632876,
+    "activeEntryPnl": -0.052557663297841506,
     "explanation": "2x recovery tier is active and price is inside the 0.75% SMA20 lead guard."
   },
   "provisional_signal": {
@@ -54,7 +54,7 @@
       "date": "2026-12-31",
       "close": 27264.361328125
     },
-    "latestSma": 27070.5615234375,
+    "latestSma": 27070.56142578125,
     "highWater": 31224.470703125,
     "highWaterDate": "2026-10-06",
     "latestDd": -0.12682710982203027,
@@ -75,7 +75,7 @@
     "last_observed_asof": "2026-12-31",
     "last_observed_target_leverage": 2,
     "last_observed_target_label": "2x",
-    "last_checked_at_utc": "2027-01-01T02:24:23Z",
+    "last_checked_at_utc": "2027-01-01T15:30:31Z",
     "last_email_sent_on": "2026-12-17",
     "last_transition": {
       "id": "2026-12-16:0->2026-12-17:2",

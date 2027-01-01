@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T02:24:25Z",
+  "generated_at_utc": "2027-01-01T15:30:32Z",
   "data_asof": "2026-12-30",
   "daily_rows": 9863,
   "quote_price": 26585.060546875,
@@ -7,7 +7,7 @@
   "quote_source": "Yahoo Finance chart endpoint",
   "sources": {
     "daily_yahoo": {
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGDAXI?period1=0&period2=1798856664&interval=1d&events=history&includeAdjustedClose=true",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGDAXI?period1=0&period2=1798903832&interval=1d&events=history&includeAdjustedClose=true",
       "ok": true,
       "status": 200
     }
@@ -71,7 +71,7 @@
     "last_observed_asof": "2026-12-30",
     "last_observed_target_leverage": 1,
     "last_observed_target_label": "1x",
-    "last_checked_at_utc": "2027-01-01T02:24:25Z",
+    "last_checked_at_utc": "2027-01-01T15:30:32Z",
     "last_email_sent_on": "2026-12-21",
     "last_transition": {
       "id": "2026-12-17:0->2026-12-21:1",
